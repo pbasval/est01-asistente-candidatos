@@ -4,7 +4,7 @@
 
 Asistente que lee una nota clínica, la compara con los criterios del estudio ficticio EST-01 y avisa al médico tratante cuando la persona **podría** ser candidata, mostrando la frase exacta de la nota que respalda cada criterio. La decisión siempre es de las personas: el asistente no contacta pacientes ni descarta a nadie sin evidencia.
 
-- **Demo (visor de evidencia):** URL_DEMO
+- **Demo (visor de evidencia):** https://est01-visor.vercel.app
 - **Repositorio:** https://github.com/pbasval/est01-asistente-candidatos
 - Datos 100 % ficticios.
 
