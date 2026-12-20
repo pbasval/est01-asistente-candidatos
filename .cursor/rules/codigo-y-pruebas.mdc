@@ -1,0 +1,12 @@
+---
+description: Convenciones de código, pruebas y commits del proyecto
+alwaysApply: true
+---
+
+# Código, pruebas y commits
+
+- Python 3.11, tipado, nombres y mensajes en español. Sin dependencias nuevas sin justificarlas en el README.
+- Cada criterio de aceptación (CA1 a CA7) tiene al menos una prueba en `tests/`. Correr `python -m pytest -q` antes de cada commit.
+- Las pruebas no llaman a la red: usan el proveedor `reglas`, `simulado` o la caché versionada del LLM.
+- Commits pequeños, mensajes en español en imperativo ("Agrega ...", "Corrige ...").
+- La clave `GEMINI_API_KEY` vive solo en `.env` (ignorado por git). Nunca imprimirla ni escribirla en archivos versionados.

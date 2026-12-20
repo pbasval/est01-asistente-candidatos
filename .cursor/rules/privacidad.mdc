@@ -1,0 +1,13 @@
+---
+description: Resguardos de privacidad para notas clínicas (regla R6 del desafío)
+alwaysApply: true
+---
+
+# Privacidad de las notas clínicas
+
+- Ningún texto de nota llega a un modelo externo sin pasar antes por `est01.pii.anonimizar`.
+- Las salidas (`outputs/`, visor, avisos, logs, caché del LLM) solo pueden contener el texto anonimizado y el código `PAC-###`. Nunca nombres, teléfonos, correos ni RUT.
+- Los RUT del paquete tienen dígito verificador inválido: detectarlos por formato, nunca validando el DV.
+- Una cita que contenga un marcador de anonimización (`[NOMBRE]`, `[TELEFONO]`, `[CORREO]`, `[RUT]`) se descarta.
+- Todo cambio en `pii.py` o en el flujo hacia el LLM debe mantener verde `tests/test_pii.py` y `tests/test_privacidad_salidas.py`.
+- No copiar al repositorio nada fuera de `est01-asistente-candidatos/` (CV, enunciados, PDF).

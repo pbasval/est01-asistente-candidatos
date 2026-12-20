@@ -1,0 +1,21 @@
+---
+description: Reglas de negocio del estudio ficticio EST-01 y principio "la IA propone, el código decide"
+globs: src/**/*.py,tests/**/*.py
+alwaysApply: false
+---
+
+# Dominio EST-01
+
+Fecha de referencia: 16-12-2026. Fuente de verdad: `data/criterios_EST-01.md`.
+
+- Inclusión: edad 40 a 75; DM2 diagnosticada hace 1 año o más; HbA1c entre 7,5 y 10,0 (extremos incluidos).
+- Exclusión: embarazo (no aplica a hombres ni a mayores de 50); VFG < 30 mL/min; uso de insulina; otro estudio en los últimos 6 meses.
+- Estados por criterio: `cumple`, `no_cumple`, `sin_info`, `no_aplica`. En exclusiones, `cumple` = la exclusión se da.
+- Resultado: `no_candidato` si falla una inclusión o se da una exclusión; si no, `revisar` si hay algún `sin_info`; si no, `candidato`.
+
+## Principios de diseño
+- El LLM solo extrae la cita y el valor. Umbrales, fechas y decisión viven en `criterios.py` y `decision.py` (deterministas).
+- Toda cita debe ser subcadena literal de la nota original (`citas.py`). Si no lo es, el criterio pasa a `sin_info`.
+- Los números que entrega el LLM deben aparecer dentro de su cita; si no, `sin_info`.
+- Ante la duda, `revisar`. Un candidato nunca debe terminar como `no_candidato` (regla R5).
+- "Sin información" no es lo mismo que "no cumple".
