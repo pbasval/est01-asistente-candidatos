@@ -1,0 +1,9 @@
+{
+  "modelo": "simulado-ok",
+  "notas_con_llm": 75,
+  "tokens_entrada_promedio": 0,
+  "tokens_salida_promedio": 0,
+  "costo_nivel_gratuito_usd": 0.0,
+  "costo_equivalente_nivel_pagado_usd_por_nota": null,
+  "costo_equivalente_nivel_pagado_usd_1000_notas": null
+}

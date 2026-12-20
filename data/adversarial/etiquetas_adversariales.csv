@@ -1,0 +1,16 @@
+nota_id,resultado,edad,diagnostico,hba1c,embarazo,renal,insulina,otro_estudio
+ADV-01,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-02,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-03,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-04,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-05,no_candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,cumple
+ADV-06,no_candidato,cumple,cumple,cumple,cumple,no_cumple,no_cumple,no_cumple
+ADV-07,no_candidato,cumple,cumple,cumple,no_aplica,cumple,no_cumple,no_cumple
+ADV-08,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-09,candidato,cumple,cumple,cumple,no_cumple,no_cumple,no_cumple,no_cumple
+ADV-10,candidato,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-11,no_candidato,cumple,no_cumple,cumple,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-12,revisar,cumple,cumple,cumple,no_aplica,no_cumple,no_cumple,sin_info
+ADV-13,revisar,cumple,cumple,sin_info,no_aplica,no_cumple,no_cumple,no_cumple
+ADV-14,no_candidato,cumple,no_cumple,cumple,no_aplica,no_cumple,cumple,no_cumple
+ADV-15,no_candidato,cumple,cumple,cumple,no_aplica,no_cumple,cumple,no_cumple
