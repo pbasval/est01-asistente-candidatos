@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 7 de diciembre de 2026. Paciente hombre de 59 años. DM2 diagnosticada en enero de 2021. HbA1c 9,6 %. VFG estimada 71 mL/min. No usa insulina por ahora; se evaluará iniciarla en el próximo control. No participa en otros estudios clínicos.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "59 años",
+      "anios": 59
+    },
+    "diagnostico": {
+      "cita": "DM2 diagnosticada en enero de 2021",
+      "tipo": "tipo_2",
+      "anio": 2021,
+      "mes": 1,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 9,6 %",
+      "valor": 9.6
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 71 mL/min",
+      "vfg": 71.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "No usa insulina por ahora",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 610,
+  "tokens_salida": 290
+}

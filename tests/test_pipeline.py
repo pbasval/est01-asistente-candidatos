@@ -70,6 +70,23 @@ def test_gemini_usa_cache_y_registra_lo_enviado(tmp_path, notas, monkeypatch):
     assert texto in guardado
 
 
+def test_cuota_agotada_rota_a_la_clave_secundaria(tmp_path, monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "clave-1")
+    monkeypatch.setenv("GEMINI_API_KEY_2", "clave-2")
+    g = ExtractorGemini(dir_cache=tmp_path, rpm=0)
+    usadas = []
+
+    def llamar(texto):
+        usadas.append(g.api_key)
+        if g.api_key == "clave-1":
+            raise RuntimeError("429 RESOURCE_EXHAUSTED")
+        return RespuestaLLM(extraccion=Extraccion(), modelo=g.modelo)
+
+    monkeypatch.setattr(g, "_llamar", llamar)
+    g.extraer("Paciente hombre de 60 años.")
+    assert usadas == ["clave-1", "clave-2"]
+
+
 class _LLMQueDescarta:
     """LLM que afirma (con cita literal) un uso de insulina que no es actual."""
 

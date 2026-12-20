@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 1 de diciembre de 2026. Paciente hombre de 66 años. Antecedentes: DM tipo 2 desde 2012, dislipidemia. HbA1c de marzo 2026: 10,6 %; control actual HbA1c 8,9 %. VFG estimada 58 mL/min. Medicamentos: metformina 1000 mg cada 12 horas, empagliflozina 10 mg diarios. No participa en otros estudios clínicos.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "66 años",
+      "anios": 66
+    },
+    "diagnostico": {
+      "cita": "DM tipo 2 desde 2012",
+      "tipo": "tipo_2",
+      "anio": 2012,
+      "mes": null,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 8,9 %",
+      "valor": 8.9
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 58 mL/min",
+      "vfg": 58.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "metformina 1000 mg cada 12 horas, empagliflozina 10 mg diarios",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 649,
+  "tokens_salida": 307
+}

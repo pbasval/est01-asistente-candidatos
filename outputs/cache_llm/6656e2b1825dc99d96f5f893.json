@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 11 de diciembre de 2026. Paciente mujer de 48 años, [RUT]. Diabetes mellitus tipo 2 diagnosticada en julio de 2019. Hb glicosilada 9,4 %. VFG estimada 88 mL/min. Sin insulina. Test de embarazo negativo. No participa en otros estudios clínicos. Acompañada por Sra. [NOMBRE], fono [TELEFONO].\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "48 años",
+      "anios": 48
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2019",
+      "tipo": "tipo_2",
+      "anio": 2019,
+      "mes": 7,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "Hb glicosilada 9,4 %",
+      "valor": 9.4
+    },
+    "embarazo": {
+      "cita": "Test de embarazo negativo",
+      "estado": "no_embarazada"
+    },
+    "renal": {
+      "cita": "VFG estimada 88 mL/min",
+      "vfg": 88.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "Sin insulina",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 628,
+  "tokens_salida": 299
+}

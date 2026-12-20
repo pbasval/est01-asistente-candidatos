@@ -1,9 +1,9 @@
 {
-  "modelo": "simulado-ok",
+  "modelo": "gemini-3.5-flash-lite",
   "notas_con_llm": 75,
-  "tokens_entrada_promedio": 0,
-  "tokens_salida_promedio": 0,
+  "tokens_entrada_promedio": 686,
+  "tokens_salida_promedio": 295,
   "costo_nivel_gratuito_usd": 0.0,
-  "costo_equivalente_nivel_pagado_usd_por_nota": null,
-  "costo_equivalente_nivel_pagado_usd_1000_notas": null
+  "costo_equivalente_nivel_pagado_usd_por_nota": 0.000943,
+  "costo_equivalente_nivel_pagado_usd_1000_notas": 0.943
 }

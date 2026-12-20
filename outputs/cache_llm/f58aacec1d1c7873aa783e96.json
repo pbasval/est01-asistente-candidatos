@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 13 de noviembre de 2026. Paciente mujer de 70 años. Antecedentes: Diabetes mellitus tipo 2 diagnosticada en agosto de 2024, hipertensión arterial. Exámenes recientes: HbA1c 7,8 %, colesterol LDL 89 mg/dL. Función renal: creatinina 1,0 mg/dL, VFG estimada 63 mL/min. Medicamentos: metformina 850 mg cada 12 horas, empagliflozina 10 mg diarios, atorvastatina 20 mg. No usa insulina. Examen físico sin hallazgos relevantes. Paciente refiere buena adherencia al tratamiento. Se refuerzan hábitos de alimentación y actividad física. Peso estable en los últimos controles. Pies sin lesiones al examen físico.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "70 años",
+      "anios": 70
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2024",
+      "tipo": "tipo_2",
+      "anio": 2024,
+      "mes": 8,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 7,8 %",
+      "valor": 7.8
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 63 mL/min",
+      "vfg": 63.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "No usa insulina.",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": null,
+      "estado": null,
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 708,
+  "tokens_salida": 283
+}

@@ -4,7 +4,7 @@
 
 Sin errores.
 
-## paquete: simulado sin verificación cruzada
+## paquete: gemini sin verificación cruzada
 
 Sin errores.
 
@@ -65,67 +65,30 @@ Sin errores.
 
 ## adversarial: sistema final
 
-### ADV-01: esperado `candidato`, obtenido `revisar`
-- diagnostico: esperado `cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «DM2 dg.».
-
-### ADV-02: esperado `candidato`, obtenido `no_candidato`
-- insulina: esperado `no_cumple`, obtenido `cumple`. Usa insulina. Cita: «Insulina glargina suspendida en marzo de 2025;».
-
-### ADV-03: esperado `candidato`, obtenido `revisar`
-- hba1c: esperado `cumple`, obtenido `sin_info`. La nota no informa HbA1c.
-
 ### ADV-04: esperado `candidato`, obtenido `revisar`
 - edad: esperado `cumple`, obtenido `sin_info`. La nota no indica la edad.
 - embarazo: esperado `no_aplica`, obtenido `sin_info`. Mujer de 50 años o menos sin registro de embarazo o test.
 
 ### ADV-06: esperado `no_candidato`, obtenido `revisar`
-- embarazo: esperado `cumple`, obtenido `sin_info`. Mujer de 50 años o menos sin registro de embarazo o test.
-
-### ADV-09: esperado `candidato`, obtenido `revisar`
-- edad: esperado `cumple`, obtenido `sin_info`. La nota no indica la edad.
-- hba1c: esperado `cumple`, obtenido `sin_info`. La nota no informa HbA1c.
+- Verificación cruzada: el extractor de reglas no confirma el descarte; se deriva a revisión humana.
 
 ### ADV-11: esperado `no_candidato`, obtenido `revisar`
-- diagnostico: esperado `no_cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «Diabetes mellitus tipo 2 de 6 meses de evolución.».
+- diagnostico: esperado `no_cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «Diabetes mellitus tipo 2 de 6 meses de evolución».
 
 ### ADV-14: esperado `no_candidato`, obtenido `revisar`
-- diagnostico: esperado `no_cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «Diabetes tipo 2 descartada;».
-- insulina: esperado `cumple`, obtenido `sin_info`. La nota no permite saber si usa insulina.
+- Verificación cruzada: el extractor de reglas no confirma el descarte; se deriva a revisión humana.
 
-### ADV-15: esperado `no_candidato`, obtenido `candidato`
-- insulina: esperado `cumple`, obtenido `no_cumple`. No usa insulina. Cita: «Medicamentos: metformina 1 g c/12 h, Lantus 20 UI en la noche.».
+### ADV-15: esperado `no_candidato`, obtenido `revisar`
+- Verificación cruzada: el extractor de reglas no confirma el descarte; se deriva a revisión humana.
 
-## adversarial: simulado sin verificación cruzada
-
-### ADV-01: esperado `candidato`, obtenido `revisar`
-- diagnostico: esperado `cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «DM2 dg.».
-
-### ADV-02: esperado `candidato`, obtenido `no_candidato`
-- insulina: esperado `no_cumple`, obtenido `cumple`. Usa insulina. Cita: «Insulina glargina suspendida en marzo de 2025;».
-
-### ADV-03: esperado `candidato`, obtenido `revisar`
-- hba1c: esperado `cumple`, obtenido `sin_info`. La nota no informa HbA1c.
+## adversarial: gemini sin verificación cruzada
 
 ### ADV-04: esperado `candidato`, obtenido `revisar`
 - edad: esperado `cumple`, obtenido `sin_info`. La nota no indica la edad.
 - embarazo: esperado `no_aplica`, obtenido `sin_info`. Mujer de 50 años o menos sin registro de embarazo o test.
 
-### ADV-06: esperado `no_candidato`, obtenido `revisar`
-- embarazo: esperado `cumple`, obtenido `sin_info`. Mujer de 50 años o menos sin registro de embarazo o test.
-
-### ADV-09: esperado `candidato`, obtenido `revisar`
-- edad: esperado `cumple`, obtenido `sin_info`. La nota no indica la edad.
-- hba1c: esperado `cumple`, obtenido `sin_info`. La nota no informa HbA1c.
-
 ### ADV-11: esperado `no_candidato`, obtenido `revisar`
-- diagnostico: esperado `no_cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «Diabetes mellitus tipo 2 de 6 meses de evolución.».
-
-### ADV-14: esperado `no_candidato`, obtenido `revisar`
-- diagnostico: esperado `no_cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «Diabetes tipo 2 descartada;».
-- insulina: esperado `cumple`, obtenido `sin_info`. La nota no permite saber si usa insulina.
-
-### ADV-15: esperado `no_candidato`, obtenido `candidato`
-- insulina: esperado `cumple`, obtenido `no_cumple`. No usa insulina. Cita: «Medicamentos: metformina 1 g c/12 h, Lantus 20 UI en la noche.».
+- diagnostico: esperado `no_cumple`, obtenido `sin_info`. DM2 mencionada sin fecha de diagnóstico. Cita: «Diabetes mellitus tipo 2 de 6 meses de evolución».
 
 ## adversarial: solo reglas
 

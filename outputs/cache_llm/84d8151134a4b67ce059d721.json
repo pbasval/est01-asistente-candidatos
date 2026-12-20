@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 3 de diciembre de 2026. Paciente mujer de 58 años. Diabetes mellitus tipo 2 diagnosticada en mayo de 2016. HbA1c 7,9 %. VFG estimada 66 mL/min. Insulina glargina suspendida en marzo de 2025; actualmente solo metformina 850 mg cada 12 horas. No participa en otros estudios clínicos.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "58 años",
+      "anios": 58
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2016",
+      "tipo": "tipo_2",
+      "anio": 2016,
+      "mes": 5,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 7,9 %",
+      "valor": 7.9
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 66 mL/min",
+      "vfg": 66.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "Insulina glargina suspendida en marzo de 2025; actualmente solo metformina 850 mg cada 12 horas.",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos.",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 629,
+  "tokens_salida": 321
+}

@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 8 de noviembre de 2026. Paciente hombre de 66 años. Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2020, hipertensión arterial. Exámenes recientes: HbA1c 8,1 %, colesterol LDL 102 mg/dL. Función renal: creatinina 1,2 mg/dL, VFG estimada 86 mL/min. Medicamentos: metformina 850 mg cada 12 horas, empagliflozina 10 mg diarios, atorvastatina 20 mg. No usa insulina. Participa actualmente en el estudio ABC-17. Se conversa sobre la importancia de los controles periódicos. Presión arterial controlada en la consulta. Sin síntomas nuevos desde el último control. Datos de contacto: [NOMBRE], teléfono [TELEFONO].\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "66 años",
+      "anios": 66
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2020",
+      "tipo": "tipo_2",
+      "anio": 2020,
+      "mes": 4,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 8,1 %",
+      "valor": 8.1
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 86 mL/min",
+      "vfg": 86.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "No usa insulina.",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "Participa actualmente en el estudio ABC-17.",
+      "estado": "actual",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 718,
+  "tokens_salida": 292
+}

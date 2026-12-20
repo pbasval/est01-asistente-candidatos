@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 5 de diciembre de 2026. Paciente mujer de 66 años. Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2021, hipertensión arterial. Exámenes recientes: HbA1c 9,2 %, colesterol LDL 107 mg/dL. Función renal: creatinina 1,2 mg/dL, VFG estimada 70 mL/min. Medicamentos: metformina 850 mg cada 12 horas, insulina NPH 18 UI en la mañana, losartán 50 mg diarios. No participa en otros estudios clínicos. Examen físico sin hallazgos relevantes. Presión arterial controlada en la consulta. Se solicitan exámenes de rutina para el próximo control.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "66 años",
+      "anios": 66
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2021",
+      "tipo": "tipo_2",
+      "anio": 2021,
+      "mes": 7,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 9,2 %",
+      "valor": 9.2
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 70 mL/min",
+      "vfg": 70.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "insulina NPH 18 UI en la mañana",
+      "estado": "usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 699,
+  "tokens_salida": 299
+}

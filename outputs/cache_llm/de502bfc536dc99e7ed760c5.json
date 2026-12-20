@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 6 de diciembre de 2026. Paciente hombre de 61 años. Diabetes mellitus tipo 2 diagnosticada en octubre de 2015. HbA1c 8,5 %. VFG estimada 80 mL/min. Sin insulina. Antecedente de participación en un estudio clínico, fecha no consignada.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "61 años",
+      "anios": 61
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2015",
+      "tipo": "tipo_2",
+      "anio": 2015,
+      "mes": 10,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 8,5 %",
+      "valor": 8.5
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 80 mL/min",
+      "vfg": 80.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "Sin insulina",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "Antecedente de participación en un estudio clínico, fecha no consignada",
+      "estado": "terminado",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 608,
+  "tokens_salida": 299
+}

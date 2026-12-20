@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 12 de diciembre de 2026. Paciente mujer de 63 años. Diabetes mellitus tipo 2 diagnosticada en octubre de 2017. HbA1c 8,4 %. VFG estimada 70 mL/min. Medicamentos: metformina 1 g c/12 h, Lantus 20 UI en la noche. No participa en otros estudios clínicos.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "63 años",
+      "anios": 63
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2017",
+      "tipo": "tipo_2",
+      "anio": 2017,
+      "mes": 10,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 8,4 %",
+      "valor": 8.4
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 70 mL/min",
+      "vfg": 70.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "Lantus 20 UI en la noche",
+      "estado": "usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 623,
+  "tokens_salida": 297
+}

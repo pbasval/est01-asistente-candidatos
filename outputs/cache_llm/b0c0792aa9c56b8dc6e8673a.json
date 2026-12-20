@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 5 de noviembre de 2026. Paciente mujer de 50 años. Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019, hipertensión arterial. Exámenes recientes: HbA1c 7,9 %, colesterol LDL 122 mg/dL. Función renal: creatinina 1,1 mg/dL, VFG estimada 73 mL/min. Medicamentos: metformina 850 mg cada 12 horas, insulina glargina 20 UI cada noche, losartán 50 mg diarios. Test de embarazo negativo. No participa en otros estudios clínicos. Examen físico sin hallazgos relevantes. Se refuerzan hábitos de alimentación y actividad física. Se conversa sobre la importancia de los controles periódicos.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "50 años",
+      "anios": 50
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019",
+      "tipo": "tipo_2",
+      "anio": 2019,
+      "mes": 9,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 7,9 %",
+      "valor": 7.9
+    },
+    "embarazo": {
+      "cita": "Test de embarazo negativo",
+      "estado": "no_embarazada"
+    },
+    "renal": {
+      "cita": "VFG estimada 73 mL/min",
+      "vfg": 73.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "insulina glargina 20 UI cada noche",
+      "estado": "usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 705,
+  "tokens_salida": 306
+}

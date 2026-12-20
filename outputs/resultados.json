@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generado": "2026-12-20T19:44:53",
+    "generado": "2026-12-20T20:12:31",
     "fecha_referencia": "2026-12-16",
-    "proveedor": "simulado",
-    "modelo": "simulado-ok"
+    "proveedor": "gemini",
+    "modelo": "gemini-3.5-flash-lite"
   },
   "resultados": [
     {
@@ -20,17 +20,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 71 años.",
+          "cita": "71 años",
           "motivo": "71 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en enero de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en enero de 2019",
           "motivo": "DM2 diagnosticada hace 95 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,6 %, colesterol LDL 86 mg/dL.",
+          "cita": "HbA1c 7,6 %",
           "motivo": "HbA1c 7,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -40,17 +40,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 91 mL/min.",
+          "cita": "VFG estimada 91 mL/min",
           "motivo": "VFG 91 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -75,17 +75,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 697,
+        "salida": 290,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -104,17 +104,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 59 años.",
+          "cita": "59 años",
           "motivo": "59 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2023",
           "motivo": "DM2 diagnosticada hace 37 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,6 %, colesterol LDL 134 mg/dL.",
+          "cita": "HbA1c 8,6 %",
           "motivo": "HbA1c 8,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -124,17 +124,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,7 mg/dL, VFG estimada 80 mL/min.",
+          "cita": "VFG estimada 80 mL/min",
           "motivo": "VFG 80 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "Participó en un estudio que terminó en enero de 2025.",
+          "cita": "Participó en un estudio que terminó en enero de 2025",
           "motivo": "El estudio anterior terminó hace 23 meses (más de 6)."
         }
       },
@@ -159,17 +159,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 704,
+        "salida": 303,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -188,17 +188,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 50 años.",
+          "cita": "50 años",
           "motivo": "50 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2019",
           "motivo": "DM2 diagnosticada hace 92 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,1 %, colesterol LDL 104 mg/dL.",
+          "cita": "HbA1c 9,1 %",
           "motivo": "HbA1c 9,1 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -208,7 +208,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 93 mL/min.",
+          "cita": "VFG estimada 93 mL/min",
           "motivo": "VFG 93 mL/min no es menor a 30."
         },
         "insulina": {
@@ -243,17 +243,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 701,
+        "salida": 292,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -272,17 +272,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 49 años.",
+          "cita": "49 años",
           "motivo": "49 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "no_cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en octubre de 2026, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2026",
           "motivo": "DM2 diagnosticada hace 2 meses (menos de 1 año)."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,6 %, colesterol LDL 102 mg/dL.",
+          "cita": "HbA1c 8,6 %",
           "motivo": "HbA1c 8,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -292,17 +292,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 90 mL/min.",
+          "cita": "VFG estimada 90 mL/min",
           "motivo": "VFG 90 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -315,17 +315,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -344,17 +344,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 58 años.",
+          "cita": "58 años",
           "motivo": "58 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2018, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2018",
           "motivo": "DM2 diagnosticada hace 104 meses."
         },
         "hba1c": {
           "estado": "no_cumple",
-          "cita": "Exámenes recientes: HbA1c 10,8 %, colesterol LDL 139 mg/dL.",
+          "cita": "HbA1c 10,8 %",
           "motivo": "HbA1c 10,8 % está fuera del rango 7,5-10,0 %."
         },
         "embarazo": {
@@ -364,7 +364,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 71 mL/min.",
+          "cita": "VFG estimada 71 mL/min",
           "motivo": "VFG 71 mL/min no es menor a 30."
         },
         "insulina": {
@@ -387,17 +387,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 702,
+        "salida": 293,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -416,17 +416,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 70 años.",
+          "cita": "70 años",
           "motivo": "70 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2024",
           "motivo": "DM2 diagnosticada hace 25 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,8 %, colesterol LDL 135 mg/dL.",
+          "cita": "HbA1c 7,8 %",
           "motivo": "HbA1c 7,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -436,17 +436,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 75 mL/min.",
+          "cita": "VFG estimada 75 mL/min",
           "motivo": "VFG 75 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "No usa insulina.",
+          "cita": "No usa insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -471,17 +471,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 292,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -505,12 +505,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2021, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2021",
           "motivo": "DM2 diagnosticada hace 61 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,0 %, colesterol LDL 106 mg/dL.",
+          "cita": "HbA1c 9,0 %",
           "motivo": "HbA1c 9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -520,7 +520,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 73 mL/min.",
+          "cita": "VFG estimada 73 mL/min.",
           "motivo": "VFG 73 mL/min no es menor a 30."
         },
         "insulina": {
@@ -555,17 +555,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 711,
+        "salida": 310,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -584,17 +584,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 53 años.",
+          "cita": "53 años",
           "motivo": "53 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en mayo de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2023",
           "motivo": "DM2 diagnosticada hace 43 meses."
         },
         "hba1c": {
           "estado": "no_cumple",
-          "cita": "Exámenes recientes: HbA1c 11,6 %, colesterol LDL 96 mg/dL.",
+          "cita": "HbA1c 11,6 %",
           "motivo": "HbA1c 11,6 % está fuera del rango 7,5-10,0 %."
         },
         "embarazo": {
@@ -604,17 +604,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 96 mL/min.",
+          "cita": "VFG estimada 96 mL/min",
           "motivo": "VFG 96 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -627,17 +627,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 294,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -664,12 +664,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2018, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2018",
           "motivo": "DM2 diagnosticada hace 99 meses."
         },
         "hba1c": {
           "estado": "no_cumple",
-          "cita": "Exámenes recientes: HbA1c 6,8 %, colesterol LDL 96 mg/dL.",
+          "cita": "HbA1c 6,8 %",
           "motivo": "HbA1c 6,8 % está fuera del rango 7,5-10,0 %."
         },
         "embarazo": {
@@ -679,7 +679,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,7 mg/dL, VFG estimada 69 mL/min.",
+          "cita": "VFG estimada 69 mL/min.",
           "motivo": "VFG 69 mL/min no es menor a 30."
         },
         "insulina": {
@@ -702,17 +702,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 715,
+        "salida": 296,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -731,17 +731,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 67 años.",
+          "cita": "67 años",
           "motivo": "67 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2023",
           "motivo": "DM2 diagnosticada hace 41 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,2 %, colesterol LDL 123 mg/dL.",
+          "cita": "HbA1c 8,2 %",
           "motivo": "HbA1c 8,2 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -751,7 +751,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 90 mL/min.",
+          "cita": "VFG estimada 90 mL/min",
           "motivo": "VFG 90 mL/min no es menor a 30."
         },
         "insulina": {
@@ -786,17 +786,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 701,
+        "salida": 292,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -815,17 +815,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 45 años.",
+          "cita": "45 años",
           "motivo": "45 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2023",
           "motivo": "DM2 diagnosticada hace 41 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,0 %, colesterol LDL 115 mg/dL.",
+          "cita": "HbA1c 9,0 %",
           "motivo": "HbA1c 9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -835,7 +835,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 102 mL/min.",
+          "cita": "VFG estimada 102 mL/min",
           "motivo": "VFG 102 mL/min no es menor a 30."
         },
         "insulina": {
@@ -870,17 +870,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 701,
+        "salida": 292,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -899,17 +899,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 53 años.",
+          "cita": "53 años",
           "motivo": "53 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en febrero de 2021, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en febrero de 2021",
           "motivo": "DM2 diagnosticada hace 70 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,1 %, colesterol LDL 123 mg/dL.",
+          "cita": "HbA1c 9,1 %",
           "motivo": "HbA1c 9,1 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -919,17 +919,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 68 mL/min.",
+          "cita": "VFG estimada 68 mL/min",
           "motivo": "VFG 68 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "cumple",
-          "cita": "Participa actualmente en el estudio ABC-82.",
+          "cita": "Participa actualmente en el estudio ABC-82",
           "motivo": "Participa actualmente en otro estudio."
         }
       },
@@ -942,17 +942,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 704,
+        "salida": 293,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -971,17 +971,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 46 años.",
+          "cita": "46 años",
           "motivo": "46 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019",
           "motivo": "DM2 diagnosticada hace 85 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,8 %, colesterol LDL 92 mg/dL.",
+          "cita": "HbA1c 7,8 %",
           "motivo": "HbA1c 7,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -991,7 +991,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 72 mL/min.",
+          "cita": "VFG estimada 72 mL/min",
           "motivo": "VFG 72 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1028,17 +1028,17 @@
           "otros estudios"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 697,
+        "salida": 290,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -1057,17 +1057,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 66 años.",
+          "cita": "66 años",
           "motivo": "66 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "no_cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 1 desde 2009, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 1 desde 2009",
           "motivo": "La diabetes registrada no es tipo 2."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,6 %, colesterol LDL 106 mg/dL.",
+          "cita": "HbA1c 7,6 %",
           "motivo": "HbA1c 7,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1077,7 +1077,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,7 mg/dL, VFG estimada 58 mL/min.",
+          "cita": "VFG estimada 58 mL/min",
           "motivo": "VFG 58 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1100,17 +1100,17 @@
         "glosa": "Diabetes mellitus tipo 1"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 696,
+        "salida": 287,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -1129,17 +1129,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 70 años.",
+          "cita": "70 años",
           "motivo": "70 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en agosto de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2024",
           "motivo": "DM2 diagnosticada hace 28 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,8 %, colesterol LDL 89 mg/dL.",
+          "cita": "HbA1c 7,8 %",
           "motivo": "HbA1c 7,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1149,7 +1149,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 63 mL/min.",
+          "cita": "VFG estimada 63 mL/min",
           "motivo": "VFG 63 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1186,17 +1186,17 @@
           "otros estudios"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 708,
+        "salida": 283,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "revisar"
@@ -1218,37 +1218,37 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 42 años.",
+          "cita": "42 años",
           "motivo": "42 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en febrero de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en febrero de 2023",
           "motivo": "DM2 diagnosticada hace 46 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,9 %, colesterol LDL 131 mg/dL.",
+          "cita": "HbA1c 8,9 %",
           "motivo": "HbA1c 8,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "no_cumple",
-          "cita": "Test de embarazo negativo.",
+          "cita": "Test de embarazo negativo",
           "motivo": "La nota descarta embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 65 mL/min.",
+          "cita": "VFG estimada 65 mL/min",
           "motivo": "VFG 65 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "cumple",
-          "cita": "Medicamentos: metformina 850 mg cada 12 horas, insulina glargina 20 UI cada noche, losartán 50 mg diarios.",
+          "cita": "insulina glargina 20 UI cada noche",
           "motivo": "Usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -1261,17 +1261,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 716,
+        "salida": 306,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -1290,17 +1290,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 42 años.",
+          "cita": "42 años",
           "motivo": "42 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2022, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2022",
           "motivo": "DM2 diagnosticada hace 49 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,9 %, colesterol LDL 140 mg/dL.",
+          "cita": "HbA1c 7,9 %",
           "motivo": "HbA1c 7,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1310,17 +1310,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 56 mL/min.",
+          "cita": "VFG estimada 56 mL/min",
           "motivo": "VFG 56 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -1347,17 +1347,17 @@
           "embarazo"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "revisar"
@@ -1376,17 +1376,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 64 años.",
+          "cita": "64 años",
           "motivo": "64 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en mayo de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2024",
           "motivo": "DM2 diagnosticada hace 31 meses."
         },
         "hba1c": {
           "estado": "no_cumple",
-          "cita": "Exámenes recientes: HbA1c 6,1 %, colesterol LDL 140 mg/dL.",
+          "cita": "HbA1c 6,1 %",
           "motivo": "HbA1c 6,1 % está fuera del rango 7,5-10,0 %."
         },
         "embarazo": {
@@ -1396,7 +1396,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 85 mL/min.",
+          "cita": "VFG estimada 85 mL/min",
           "motivo": "VFG 85 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1419,17 +1419,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 703,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -1451,17 +1451,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 63 años.",
+          "cita": "63 años",
           "motivo": "63 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019",
           "motivo": "DM2 diagnosticada hace 85 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,6 %, colesterol LDL 96 mg/dL.",
+          "cita": "HbA1c 7,6 %",
           "motivo": "HbA1c 7,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1471,7 +1471,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 98 mL/min.",
+          "cita": "VFG estimada 98 mL/min",
           "motivo": "VFG 98 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1481,7 +1481,7 @@
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -1508,17 +1508,17 @@
           "uso de insulina"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 669,
+        "salida": 287,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "revisar"
@@ -1537,17 +1537,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 47 años.",
+          "cita": "47 años",
           "motivo": "47 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "no_cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2026, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2026",
           "motivo": "DM2 diagnosticada hace 3 meses (menos de 1 año)."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,0 %, colesterol LDL 96 mg/dL.",
+          "cita": "HbA1c 9,0 %",
           "motivo": "HbA1c 9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1557,7 +1557,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 107 mL/min.",
+          "cita": "VFG estimada 107 mL/min.",
           "motivo": "VFG 107 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1580,17 +1580,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 701,
+        "salida": 303,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -1609,17 +1609,17 @@
       "criterios": {
         "edad": {
           "estado": "no_cumple",
-          "cita": "Paciente mujer de 31 años.",
+          "cita": "31 años",
           "motivo": "31 años está fuera del rango 40-75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2018, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2018",
           "motivo": "DM2 diagnosticada hace 104 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,1 %, colesterol LDL 129 mg/dL.",
+          "cita": "HbA1c 9,1 %",
           "motivo": "HbA1c 9,1 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1629,7 +1629,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 65 mL/min.",
+          "cita": "VFG estimada 65 mL/min.",
           "motivo": "VFG 65 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1652,17 +1652,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 702,
+        "salida": 299,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -1681,17 +1681,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 56 años.",
+          "cita": "56 años",
           "motivo": "56 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2024",
           "motivo": "DM2 diagnosticada hace 32 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,9 %, colesterol LDL 119 mg/dL.",
+          "cita": "HbA1c 8,9 %",
           "motivo": "HbA1c 8,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1701,7 +1701,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,3 mg/dL, VFG estimada 68 mL/min.",
+          "cita": "VFG estimada 68 mL/min",
           "motivo": "VFG 68 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1736,17 +1736,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 699,
+        "salida": 290,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -1765,17 +1765,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 50 años.",
+          "cita": "50 años",
           "motivo": "50 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2021, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2021",
           "motivo": "DM2 diagnosticada hace 63 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,5 %, colesterol LDL 115 mg/dL.",
+          "cita": "HbA1c 9,5 %",
           "motivo": "HbA1c 9,5 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1785,7 +1785,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,8 mg/dL, VFG estimada 99 mL/min.",
+          "cita": "VFG estimada 99 mL/min",
           "motivo": "VFG 99 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1820,17 +1820,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 710,
+        "salida": 313,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -1854,12 +1854,12 @@
         },
         "diagnostico": {
           "estado": "sin_info",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 en control regular, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2",
           "motivo": "DM2 mencionada sin fecha de diagnóstico."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,8 %, colesterol LDL 87 mg/dL.",
+          "cita": "HbA1c 8,8 %",
           "motivo": "HbA1c 8,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -1869,7 +1869,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 91 mL/min.",
+          "cita": "VFG estimada 91 mL/min.",
           "motivo": "VFG 91 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1905,17 +1905,17 @@
           "DM2 (E11) de 1 año o más"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 692,
+        "salida": 281,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "revisar"
@@ -1934,12 +1934,12 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 74 años.",
+          "cita": "mujer de 74 años",
           "motivo": "74 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en octubre de 2020, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2020",
           "motivo": "DM2 diagnosticada hace 74 meses."
         },
         "hba1c": {
@@ -1954,7 +1954,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 77 mL/min.",
+          "cita": "VFG estimada 77 mL/min",
           "motivo": "VFG 77 mL/min no es menor a 30."
         },
         "insulina": {
@@ -1990,17 +1990,17 @@
           "HbA1c en rango"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 705,
+        "salida": 282,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "revisar"
@@ -2024,12 +2024,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019",
           "motivo": "DM2 diagnosticada hace 87 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,5 %, colesterol LDL 140 mg/dL.",
+          "cita": "HbA1c 8,5 %",
           "motivo": "HbA1c 8,5 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2039,7 +2039,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 100 mL/min.",
+          "cita": "VFG estimada 100 mL/min.",
           "motivo": "VFG 100 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2062,17 +2062,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 706,
+        "salida": 297,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -2091,37 +2091,37 @@
       "criterios": {
         "edad": {
           "estado": "no_cumple",
-          "cita": "Paciente mujer de 32 años.",
+          "cita": "32 años",
           "motivo": "32 años está fuera del rango 40-75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en diciembre de 2021, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en diciembre de 2021",
           "motivo": "DM2 diagnosticada hace 60 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,7 %, colesterol LDL 132 mg/dL.",
+          "cita": "HbA1c 8,7 %",
           "motivo": "HbA1c 8,7 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "cumple",
-          "cita": "Cursa embarazo de 13 semanas.",
+          "cita": "Cursa embarazo de 13 semanas",
           "motivo": "La nota registra embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 64 mL/min.",
+          "cita": "VFG estimada 64 mL/min",
           "motivo": "VFG 64 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -2135,17 +2135,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 711,
+        "salida": 304,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -2164,37 +2164,37 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 50 años.",
+          "cita": "50 años",
           "motivo": "50 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019",
           "motivo": "DM2 diagnosticada hace 87 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,9 %, colesterol LDL 122 mg/dL.",
+          "cita": "HbA1c 7,9 %",
           "motivo": "HbA1c 7,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "no_cumple",
-          "cita": "Test de embarazo negativo.",
+          "cita": "Test de embarazo negativo",
           "motivo": "La nota descarta embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 73 mL/min.",
+          "cita": "VFG estimada 73 mL/min",
           "motivo": "VFG 73 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "cumple",
-          "cita": "Medicamentos: metformina 850 mg cada 12 horas, insulina glargina 20 UI cada noche, losartán 50 mg diarios.",
+          "cita": "insulina glargina 20 UI cada noche",
           "motivo": "Usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -2207,17 +2207,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 705,
+        "salida": 306,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -2236,17 +2236,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 43 años.",
+          "cita": "43 años",
           "motivo": "43 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2019",
           "motivo": "DM2 diagnosticada hace 87 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,3 %, colesterol LDL 109 mg/dL.",
+          "cita": "HbA1c 8,3 %",
           "motivo": "HbA1c 8,3 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2256,7 +2256,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,8 mg/dL, VFG estimada 108 mL/min.",
+          "cita": "VFG estimada 108 mL/min.",
           "motivo": "VFG 108 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2291,17 +2291,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 708,
+        "salida": 302,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -2323,17 +2323,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 51 años.",
+          "cita": "51 años",
           "motivo": "51 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en junio de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en junio de 2019",
           "motivo": "DM2 diagnosticada hace 90 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,2 %, colesterol LDL 128 mg/dL.",
+          "cita": "HbA1c 9,2 %",
           "motivo": "HbA1c 9,2 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2343,7 +2343,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 102 mL/min.",
+          "cita": "VFG estimada 102 mL/min",
           "motivo": "VFG 102 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2366,17 +2366,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 718,
+        "salida": 295,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -2395,17 +2395,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 48 años.",
+          "cita": "48 años",
           "motivo": "48 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2024",
           "motivo": "DM2 diagnosticada hace 25 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,8 %, colesterol LDL 113 mg/dL.",
+          "cita": "HbA1c 9,8 %",
           "motivo": "HbA1c 9,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2415,7 +2415,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,8 mg/dL, VFG estimada 73 mL/min.",
+          "cita": "VFG estimada 73 mL/min",
           "motivo": "VFG 73 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2450,17 +2450,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 701,
+        "salida": 293,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -2484,12 +2484,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en enero de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en enero de 2024",
           "motivo": "DM2 diagnosticada hace 35 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,7 %, colesterol LDL 100 mg/dL.",
+          "cita": "HbA1c 9,7 %",
           "motivo": "HbA1c 9,7 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2499,7 +2499,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,3 mg/dL, VFG estimada 67 mL/min.",
+          "cita": "VFG estimada 67 mL/min.",
           "motivo": "VFG 67 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2534,17 +2534,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 704,
+        "salida": 305,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -2563,17 +2563,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 73 años.",
+          "cita": "mujer de 73 años",
           "motivo": "73 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "no_cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 1 desde 1995, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 1 desde 1995",
           "motivo": "La diabetes registrada no es tipo 2."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,7 %, colesterol LDL 106 mg/dL.",
+          "cita": "HbA1c 8,7 %",
           "motivo": "HbA1c 8,7 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2583,7 +2583,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,8 mg/dL, VFG estimada 87 mL/min.",
+          "cita": "VFG estimada 87 mL/min",
           "motivo": "VFG 87 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2606,17 +2606,17 @@
         "glosa": "Diabetes mellitus tipo 1"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 696,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -2635,17 +2635,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 66 años.",
+          "cita": "66 años",
           "motivo": "66 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2021, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2021",
           "motivo": "DM2 diagnosticada hace 65 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,2 %, colesterol LDL 107 mg/dL.",
+          "cita": "HbA1c 9,2 %",
           "motivo": "HbA1c 9,2 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2655,17 +2655,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 70 mL/min.",
+          "cita": "VFG estimada 70 mL/min",
           "motivo": "VFG 70 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "cumple",
-          "cita": "Medicamentos: metformina 850 mg cada 12 horas, insulina NPH 18 UI en la mañana, losartán 50 mg diarios.",
+          "cita": "insulina NPH 18 UI en la mañana",
           "motivo": "Usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -2678,17 +2678,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 699,
+        "salida": 299,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -2710,17 +2710,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 43 años.",
+          "cita": "43 años",
           "motivo": "43 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2022, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2022",
           "motivo": "DM2 diagnosticada hace 49 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,9 %, colesterol LDL 89 mg/dL.",
+          "cita": "HbA1c 7,9 %",
           "motivo": "HbA1c 7,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2730,7 +2730,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 108 mL/min.",
+          "cita": "VFG estimada 108 mL/min",
           "motivo": "VFG 108 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2765,17 +2765,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 725,
+        "salida": 306,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -2794,17 +2794,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 55 años.",
+          "cita": "55 años",
           "motivo": "55 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019",
           "motivo": "DM2 diagnosticada hace 85 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,6 %, colesterol LDL 113 mg/dL.",
+          "cita": "HbA1c 9,6 %",
           "motivo": "HbA1c 9,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2851,17 +2851,17 @@
           "función renal"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 692,
+        "salida": 281,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -2880,17 +2880,17 @@
       "criterios": {
         "edad": {
           "estado": "no_cumple",
-          "cita": "Paciente mujer de 31 años.",
+          "cita": "31 años",
           "motivo": "31 años está fuera del rango 40-75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en febrero de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en febrero de 2023",
           "motivo": "DM2 diagnosticada hace 46 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,7 %, colesterol LDL 100 mg/dL.",
+          "cita": "HbA1c 9,7 %",
           "motivo": "HbA1c 9,7 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2900,7 +2900,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 109 mL/min.",
+          "cita": "VFG estimada 109 mL/min.",
           "motivo": "VFG 109 mL/min no es menor a 30."
         },
         "insulina": {
@@ -2923,17 +2923,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 709,
+        "salida": 302,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -2952,17 +2952,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 44 años.",
+          "cita": "44 años",
           "motivo": "44 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2023",
           "motivo": "DM2 diagnosticada hace 41 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,0 %, colesterol LDL 134 mg/dL.",
+          "cita": "HbA1c 8,0 %",
           "motivo": "HbA1c 8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -2972,7 +2972,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 56 mL/min.",
+          "cita": "VFG estimada 56 mL/min",
           "motivo": "VFG 56 mL/min no es menor a 30."
         },
         "insulina": {
@@ -3007,17 +3007,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 702,
+        "salida": 301,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -3041,7 +3041,7 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2018, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2018",
           "motivo": "DM2 diagnosticada hace 104 meses."
         },
         "hba1c": {
@@ -3056,7 +3056,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 97 mL/min.",
+          "cita": "VFG estimada 97 mL/min.",
           "motivo": "VFG 97 mL/min no es menor a 30."
         },
         "insulina": {
@@ -3092,17 +3092,17 @@
           "HbA1c en rango"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 710,
+        "salida": 292,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3121,27 +3121,27 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 47 años.",
+          "cita": "mujer de 47 años",
           "motivo": "47 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en marzo de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en marzo de 2023",
           "motivo": "DM2 diagnosticada hace 45 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,7 %, colesterol LDL 96 mg/dL.",
+          "cita": "HbA1c 7,7 %",
           "motivo": "HbA1c 7,7 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "no_cumple",
-          "cita": "Test de embarazo negativo.",
+          "cita": "Test de embarazo negativo",
           "motivo": "La nota descarta embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 82 mL/min.",
+          "cita": "VFG estimada 82 mL/min",
           "motivo": "VFG 82 mL/min no es menor a 30."
         },
         "insulina": {
@@ -3151,7 +3151,7 @@
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -3178,17 +3178,17 @@
           "uso de insulina"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 680,
+        "salida": 296,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3210,17 +3210,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 49 años.",
+          "cita": "49 años",
           "motivo": "49 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2020, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2020",
           "motivo": "DM2 diagnosticada hace 77 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,5 %, colesterol LDL 92 mg/dL.",
+          "cita": "HbA1c 8,5 %",
           "motivo": "HbA1c 8,5 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3230,7 +3230,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,8 mg/dL, VFG estimada 88 mL/min.",
+          "cita": "VFG estimada 88 mL/min",
           "motivo": "VFG 88 mL/min no es menor a 30."
         },
         "insulina": {
@@ -3265,17 +3265,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 714,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3294,37 +3294,37 @@
       "criterios": {
         "edad": {
           "estado": "no_cumple",
-          "cita": "Paciente mujer de 38 años.",
+          "cita": "38 años",
           "motivo": "38 años está fuera del rango 40-75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en octubre de 2019, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2019",
           "motivo": "DM2 diagnosticada hace 86 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,2 %, colesterol LDL 138 mg/dL.",
+          "cita": "HbA1c 8,2 %",
           "motivo": "HbA1c 8,2 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "cumple",
-          "cita": "Cursa embarazo de 26 semanas.",
+          "cita": "Cursa embarazo de 26 semanas",
           "motivo": "La nota registra embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 81 mL/min.",
+          "cita": "VFG estimada 81 mL/min",
           "motivo": "VFG 81 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "No usa insulina.",
+          "cita": "No usa insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -3338,17 +3338,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 709,
+        "salida": 305,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3372,12 +3372,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2024",
           "motivo": "DM2 diagnosticada hace 32 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,4 %, colesterol LDL 92 mg/dL.",
+          "cita": "HbA1c 9,4 %",
           "motivo": "HbA1c 9,4 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3387,7 +3387,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 106 mL/min.",
+          "cita": "VFG estimada 106 mL/min.",
           "motivo": "VFG 106 mL/min no es menor a 30."
         },
         "insulina": {
@@ -3424,17 +3424,17 @@
           "embarazo"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 298,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3453,17 +3453,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 70 años.",
+          "cita": "70 años",
           "motivo": "70 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2022, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2022",
           "motivo": "DM2 diagnosticada hace 53 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,9 %, colesterol LDL 118 mg/dL.",
+          "cita": "HbA1c 9,9 %",
           "motivo": "HbA1c 9,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3473,7 +3473,7 @@
         },
         "renal": {
           "estado": "cumple",
-          "cita": "Función renal: creatinina 2,8 mg/dL, VFG estimada 15 mL/min.",
+          "cita": "VFG estimada 15 mL/min",
           "motivo": "VFG 15 mL/min es menor a 30: insuficiencia renal grave."
         },
         "insulina": {
@@ -3496,17 +3496,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -3525,17 +3525,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 72 años.",
+          "cita": "72 años",
           "motivo": "72 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en enero de 2022, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en enero de 2022",
           "motivo": "DM2 diagnosticada hace 59 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,8 %, colesterol LDL 87 mg/dL.",
+          "cita": "HbA1c 8,8 %",
           "motivo": "HbA1c 8,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3582,17 +3582,17 @@
           "función renal"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 690,
+        "salida": 279,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "revisar"
@@ -3614,17 +3614,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 66 años.",
+          "cita": "66 años",
           "motivo": "66 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2020, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2020",
           "motivo": "DM2 diagnosticada hace 80 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,1 %, colesterol LDL 102 mg/dL.",
+          "cita": "HbA1c 8,1 %",
           "motivo": "HbA1c 8,1 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3634,7 +3634,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 86 mL/min.",
+          "cita": "VFG estimada 86 mL/min",
           "motivo": "VFG 86 mL/min no es menor a 30."
         },
         "insulina": {
@@ -3657,17 +3657,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 718,
+        "salida": 292,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3689,17 +3689,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 74 años.",
+          "cita": "74 años",
           "motivo": "74 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en febrero de 2022, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en febrero de 2022",
           "motivo": "DM2 diagnosticada hace 58 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,0 %, colesterol LDL 101 mg/dL.",
+          "cita": "HbA1c 9,0 %",
           "motivo": "HbA1c 9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3709,7 +3709,7 @@
         },
         "renal": {
           "estado": "cumple",
-          "cita": "Función renal: creatinina 3,4 mg/dL, VFG estimada 28 mL/min.",
+          "cita": "VFG estimada 28 mL/min",
           "motivo": "VFG 28 mL/min es menor a 30: insuficiencia renal grave."
         },
         "insulina": {
@@ -3732,17 +3732,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 709,
+        "salida": 292,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -3766,12 +3766,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en octubre de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2023",
           "motivo": "DM2 diagnosticada hace 38 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,3 %, colesterol LDL 92 mg/dL.",
+          "cita": "HbA1c 8,3 %",
           "motivo": "HbA1c 8,3 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3781,7 +3781,7 @@
         },
         "renal": {
           "estado": "cumple",
-          "cita": "Función renal: creatinina 3,5 mg/dL, VFG estimada 19 mL/min.",
+          "cita": "VFG estimada 19 mL/min.",
           "motivo": "VFG 19 mL/min es menor a 30: insuficiencia renal grave."
         },
         "insulina": {
@@ -3804,17 +3804,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 698,
+        "salida": 295,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3833,37 +3833,37 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 48 años.",
+          "cita": "48 años",
           "motivo": "48 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en marzo de 2022, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en marzo de 2022",
           "motivo": "DM2 diagnosticada hace 57 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,8 %, colesterol LDL 127 mg/dL.",
+          "cita": "HbA1c 8,8 %",
           "motivo": "HbA1c 8,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "no_cumple",
-          "cita": "Test de embarazo negativo.",
+          "cita": "Test de embarazo negativo",
           "motivo": "La nota descarta embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 77 mL/min.",
+          "cita": "VFG estimada 77 mL/min",
           "motivo": "VFG 77 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -3888,17 +3888,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 709,
+        "salida": 299,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -3920,17 +3920,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 64 años.",
+          "cita": "64 años",
           "motivo": "64 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "no_cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en septiembre de 2026, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en septiembre de 2026",
           "motivo": "DM2 diagnosticada hace 3 meses (menos de 1 año)."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,1 %, colesterol LDL 115 mg/dL.",
+          "cita": "HbA1c 9,1 %",
           "motivo": "HbA1c 9,1 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -3940,17 +3940,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,2 mg/dL, VFG estimada 55 mL/min.",
+          "cita": "VFG estimada 55 mL/min",
           "motivo": "VFG 55 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -3963,17 +3963,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 713,
+        "salida": 290,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -3992,17 +3992,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 53 años.",
+          "cita": "53 años",
           "motivo": "53 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en abril de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2024",
           "motivo": "DM2 diagnosticada hace 32 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,6 %, colesterol LDL 122 mg/dL.",
+          "cita": "HbA1c 9,6 %",
           "motivo": "HbA1c 9,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4012,7 +4012,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 109 mL/min.",
+          "cita": "VFG estimada 109 mL/min",
           "motivo": "VFG 109 mL/min no es menor a 30."
         },
         "insulina": {
@@ -4047,17 +4047,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 703,
+        "salida": 293,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -4076,17 +4076,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 53 años.",
+          "cita": "53 años",
           "motivo": "53 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2022, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2022",
           "motivo": "DM2 diagnosticada hace 49 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,0 %, colesterol LDL 109 mg/dL.",
+          "cita": "HbA1c 9,0 %",
           "motivo": "HbA1c 9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4096,17 +4096,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 79 mL/min.",
+          "cita": "VFG estimada 79 mL/min",
           "motivo": "VFG 79 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "Participó en un estudio que terminó en enero de 2025.",
+          "cita": "Participó en un estudio que terminó en enero de 2025",
           "motivo": "El estudio anterior terminó hace 23 meses (más de 6)."
         }
       },
@@ -4131,17 +4131,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 714,
+        "salida": 305,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "candidato"
@@ -4160,17 +4160,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 55 años.",
+          "cita": "55 años",
           "motivo": "55 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en mayo de 2018, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2018",
           "motivo": "DM2 diagnosticada hace 103 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,1 %, colesterol LDL 117 mg/dL.",
+          "cita": "HbA1c 8,1 %",
           "motivo": "HbA1c 8,1 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4180,7 +4180,7 @@
         },
         "renal": {
           "estado": "cumple",
-          "cita": "Función renal: creatinina 3,8 mg/dL, VFG estimada 14 mL/min.",
+          "cita": "VFG estimada 14 mL/min",
           "motivo": "VFG 14 mL/min es menor a 30: insuficiencia renal grave."
         },
         "insulina": {
@@ -4203,17 +4203,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 703,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -4237,12 +4237,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en agosto de 2020, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2020",
           "motivo": "DM2 diagnosticada hace 76 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,5 %, colesterol LDL 87 mg/dL.",
+          "cita": "HbA1c 8,5 %",
           "motivo": "HbA1c 8,5 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4252,7 +4252,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 93 mL/min.",
+          "cita": "VFG estimada 93 mL/min.",
           "motivo": "VFG 93 mL/min no es menor a 30."
         },
         "insulina": {
@@ -4275,17 +4275,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 297,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -4307,17 +4307,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 74 años.",
+          "cita": "74 años",
           "motivo": "74 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en agosto de 2024, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2024",
           "motivo": "DM2 diagnosticada hace 28 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,0 %, colesterol LDL 123 mg/dL.",
+          "cita": "HbA1c 9,0 %",
           "motivo": "HbA1c 9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4327,17 +4327,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,9 mg/dL, VFG estimada 78 mL/min.",
+          "cita": "VFG estimada 78 mL/min",
           "motivo": "VFG 78 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "cumple",
-          "cita": "Medicamentos: metformina 850 mg cada 12 horas, insulina glargina 20 UI cada noche, losartán 50 mg diarios.",
+          "cita": "insulina glargina 20 UI cada noche",
           "motivo": "Usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -4350,17 +4350,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 711,
+        "salida": 299,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -4384,12 +4384,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en agosto de 2021, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2021",
           "motivo": "DM2 diagnosticada hace 64 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,2 %, colesterol LDL 102 mg/dL.",
+          "cita": "HbA1c 8,2 %",
           "motivo": "HbA1c 8,2 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4399,7 +4399,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,7 mg/dL, VFG estimada 104 mL/min.",
+          "cita": "VFG estimada 104 mL/min.",
           "motivo": "VFG 104 mL/min no es menor a 30."
         },
         "insulina": {
@@ -4434,17 +4434,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 703,
+        "salida": 298,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -4463,17 +4463,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 52 años.",
+          "cita": "52 años",
           "motivo": "52 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en enero de 2020, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en enero de 2020",
           "motivo": "DM2 diagnosticada hace 83 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,8 %, colesterol LDL 110 mg/dL.",
+          "cita": "HbA1c 9,8 %",
           "motivo": "HbA1c 9,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4483,7 +4483,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 62 mL/min.",
+          "cita": "VFG estimada 62 mL/min",
           "motivo": "VFG 62 mL/min no es menor a 30."
         },
         "insulina": {
@@ -4518,17 +4518,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 698,
+        "salida": 293,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -4547,17 +4547,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 61 años.",
+          "cita": "61 años",
           "motivo": "61 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "sin_info",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 en control regular, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2",
           "motivo": "DM2 mencionada sin fecha de diagnóstico."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 9,3 %, colesterol LDL 125 mg/dL.",
+          "cita": "HbA1c 9,3 %",
           "motivo": "HbA1c 9,3 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4567,17 +4567,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,1 mg/dL, VFG estimada 86 mL/min.",
+          "cita": "VFG estimada 86 mL/min",
           "motivo": "VFG 86 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -4603,17 +4603,17 @@
           "DM2 (E11) de 1 año o más"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 696,
+        "salida": 275,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": null
@@ -4632,17 +4632,17 @@
       "criterios": {
         "edad": {
           "estado": "no_cumple",
-          "cita": "Paciente hombre de 85 años.",
+          "cita": "85 años",
           "motivo": "85 años está fuera del rango 40-75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2023, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2023",
           "motivo": "DM2 diagnosticada hace 37 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 8,3 %, colesterol LDL 117 mg/dL.",
+          "cita": "HbA1c 8,3 %",
           "motivo": "HbA1c 8,3 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4652,7 +4652,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 1,0 mg/dL, VFG estimada 56 mL/min.",
+          "cita": "VFG estimada 56 mL/min",
           "motivo": "VFG 56 mL/min no es menor a 30."
         },
         "insulina": {
@@ -4675,17 +4675,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 700,
+        "salida": 291,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -4704,17 +4704,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 57 años.",
+          "cita": "57 años",
           "motivo": "57 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "no_cumple",
-          "cita": "Antecedentes: Diabetes mellitus tipo 2 diagnosticada en agosto de 2026, hipertensión arterial.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2026",
           "motivo": "DM2 diagnosticada hace 4 meses (menos de 1 año)."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "Exámenes recientes: HbA1c 7,6 %, colesterol LDL 139 mg/dL.",
+          "cita": "HbA1c 7,6 %",
           "motivo": "HbA1c 7,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4724,7 +4724,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "Función renal: creatinina 0,7 mg/dL, VFG estimada 72 mL/min.",
+          "cita": "VFG estimada 72 mL/min",
           "motivo": "VFG 72 mL/min no es menor a 30."
         },
         "insulina": {
@@ -4747,17 +4747,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 696,
+        "salida": 290,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "paquete",
       "etiqueta": "no_candidato"
@@ -4776,17 +4776,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "hombre, 62 años.",
+          "cita": "62 años",
           "motivo": "62 años está entre 40 y 75."
         },
         "diagnostico": {
-          "estado": "sin_info",
-          "cita": "DM2 dg.",
-          "motivo": "DM2 mencionada sin fecha de diagnóstico."
+          "estado": "cumple",
+          "cita": "DM2 dg. en 2017",
+          "motivo": "DM2 diagnosticada en 2017."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c: 8.1%.",
+          "cita": "HbA1c: 8.1%",
           "motivo": "HbA1c 8,1 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4796,23 +4796,23 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "TFG 84 ml/min.",
+          "cita": "TFG 84 ml/min",
           "motivo": "VFG 84 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Niega uso de insulina.",
+          "cita": "Niega uso de insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No ha participado en ensayos clínicos.",
+          "cita": "No ha participado en ensayos clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
-      "resultado": "revisar",
+      "resultado": "candidato",
       "motivos": [
-        "Sin información: DM2 hace 1 año o más."
+        "Cumple las tres inclusiones y ninguna exclusión."
       ],
       "cie10": {
         "codigo": "E11",
@@ -4822,27 +4822,28 @@
         "aviso_id": "AV-PAC-901",
         "para": "MED-01",
         "paciente_id": "PAC-901",
-        "texto": "EST-01: PAC-901 podría calificar. Cumple edad, HbA1c en rango. Falta confirmar: DM2 (E11) de 1 año o más. Revise la evidencia antes de decidir.",
-        "palabras": 24,
+        "texto": "EST-01: PAC-901 podría ser candidato. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango; sin exclusiones en la nota. Revise la evidencia y decida si conversa con la persona.",
+        "palabras": 32,
         "cumple": [
           "edad",
+          "DM2 (E11) de 1 año o más",
           "HbA1c en rango"
         ],
-        "faltan": [
-          "DM2 (E11) de 1 año o más"
-        ]
+        "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
-      "discrepancias_con_reglas": [],
+      "discrepancias_con_reglas": [
+        "diagnostico"
+      ],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 629,
+        "salida": 287,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "candidato"
@@ -4861,17 +4862,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 58 años.",
+          "cita": "58 años",
           "motivo": "58 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2016.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2016",
           "motivo": "DM2 diagnosticada hace 127 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 7,9 %.",
+          "cita": "HbA1c 7,9 %",
           "motivo": "HbA1c 7,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -4881,13 +4882,13 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 66 mL/min.",
+          "cita": "VFG estimada 66 mL/min",
           "motivo": "VFG 66 mL/min no es menor a 30."
         },
         "insulina": {
-          "estado": "cumple",
-          "cita": "Insulina glargina suspendida en marzo de 2025;",
-          "motivo": "Usa insulina."
+          "estado": "no_cumple",
+          "cita": "Insulina glargina suspendida en marzo de 2025; actualmente solo metformina 850 mg cada 12 horas.",
+          "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
@@ -4895,26 +4896,40 @@
           "motivo": "No participa en otros estudios."
         }
       },
-      "resultado": "no_candidato",
+      "resultado": "candidato",
       "motivos": [
-        "Exclusión presente: uso de insulina."
+        "Cumple las tres inclusiones y ninguna exclusión."
       ],
       "cie10": {
         "codigo": "E11",
         "glosa": "Diabetes mellitus tipo 2"
       },
-      "aviso": null,
-      "extractor": "simulado",
+      "aviso": {
+        "aviso_id": "AV-PAC-902",
+        "para": "MED-02",
+        "paciente_id": "PAC-902",
+        "texto": "EST-01: PAC-902 podría ser candidato. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango; sin exclusiones en la nota. Revise la evidencia y decida si conversa con la persona.",
+        "palabras": 32,
+        "cumple": [
+          "edad",
+          "DM2 (E11) de 1 año o más",
+          "HbA1c en rango"
+        ],
+        "faltan": []
+      },
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
-      "discrepancias_con_reglas": [],
+      "discrepancias_con_reglas": [
+        "insulina"
+      ],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 629,
+        "salida": 321,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "candidato"
@@ -4933,18 +4948,18 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 66 años.",
+          "cita": "66 años",
           "motivo": "66 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Antecedentes: DM tipo 2 desde 2012, dislipidemia.",
+          "cita": "DM tipo 2 desde 2012",
           "motivo": "DM2 diagnosticada en 2012."
         },
         "hba1c": {
-          "estado": "sin_info",
-          "cita": null,
-          "motivo": "La nota no informa HbA1c."
+          "estado": "cumple",
+          "cita": "HbA1c 8,9 %",
+          "motivo": "HbA1c 8,9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "no_aplica",
@@ -4953,23 +4968,23 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 58 mL/min.",
+          "cita": "VFG estimada 58 mL/min",
           "motivo": "VFG 58 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Medicamentos: metformina 1000 mg cada 12 horas, empagliflozina 10 mg diarios.",
+          "cita": "metformina 1000 mg cada 12 horas, empagliflozina 10 mg diarios",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
-      "resultado": "revisar",
+      "resultado": "candidato",
       "motivos": [
-        "Sin información: HbA1c 7,5-10 %."
+        "Cumple las tres inclusiones y ninguna exclusión."
       ],
       "cie10": {
         "codigo": "E11",
@@ -4979,32 +4994,28 @@
         "aviso_id": "AV-PAC-903",
         "para": "MED-03",
         "paciente_id": "PAC-903",
-        "texto": "EST-01: PAC-903 podría calificar. Cumple edad, DM2 (E11) de 1 año o más. Falta confirmar: HbA1c en rango. Revise la evidencia antes de decidir.",
-        "palabras": 24,
+        "texto": "EST-01: PAC-903 podría ser candidato. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango; sin exclusiones en la nota. Revise la evidencia y decida si conversa con la persona.",
+        "palabras": 32,
         "cumple": [
           "edad",
-          "DM2 (E11) de 1 año o más"
-        ],
-        "faltan": [
+          "DM2 (E11) de 1 año o más",
           "HbA1c en rango"
-        ]
+        ],
+        "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
-      "citas_descartadas": [
-        {
-          "criterio": "hba1c",
-          "motivo": "El valor valor=20.0 no está escrito en la cita."
-        }
+      "citas_descartadas": [],
+      "discrepancias_con_reglas": [
+        "hba1c"
       ],
-      "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 649,
+        "salida": 307,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "candidato"
@@ -5028,12 +5039,12 @@
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2019.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en agosto de 2019",
           "motivo": "DM2 diagnosticada hace 88 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 8,2 %.",
+          "cita": "HbA1c 8,2 %",
           "motivo": "HbA1c 8,2 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5043,17 +5054,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 90 mL/min.",
+          "cita": "VFG estimada 90 mL/min",
           "motivo": "VFG 90 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -5081,17 +5092,17 @@
           "embarazo"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 602,
+        "salida": 287,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "candidato"
@@ -5110,17 +5121,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 55 años.",
+          "cita": "55 años",
           "motivo": "55 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en junio de 2018.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en junio de 2018",
           "motivo": "DM2 diagnosticada hace 102 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 8,7 %.",
+          "cita": "HbA1c 8,7 %",
           "motivo": "HbA1c 8,7 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5130,7 +5141,7 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 77 mL/min.",
+          "cita": "VFG estimada 77 mL/min",
           "motivo": "VFG 77 mL/min no es menor a 30."
         },
         "insulina": {
@@ -5153,17 +5164,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 615,
+        "salida": 308,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "no_candidato"
@@ -5182,43 +5193,44 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 44 años.",
+          "cita": "mujer de 44 años",
           "motivo": "44 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2020.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en abril de 2020",
           "motivo": "DM2 diagnosticada hace 80 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 8,0 %.",
+          "cita": "HbA1c 8,0 %",
           "motivo": "HbA1c 8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
-          "estado": "sin_info",
-          "cita": null,
-          "motivo": "Mujer de 50 años o menos sin registro de embarazo o test."
+          "estado": "cumple",
+          "cita": "Gestante de 20 semanas",
+          "motivo": "La nota registra embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 95 mL/min.",
+          "cita": "VFG estimada 95 mL/min",
           "motivo": "VFG 95 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
       "resultado": "revisar",
       "motivos": [
-        "Sin información: embarazo."
+        "Exclusión presente: embarazo.",
+        "Verificación cruzada: el extractor de reglas no confirma el descarte; se deriva a revisión humana."
       ],
       "cie10": {
         "codigo": "E11",
@@ -5228,28 +5240,28 @@
         "aviso_id": "AV-PAC-906",
         "para": "MED-06",
         "paciente_id": "PAC-906",
-        "texto": "EST-01: PAC-906 podría calificar. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango. Falta confirmar: embarazo. Revise la evidencia antes de decidir.",
+        "texto": "EST-01: PAC-906 podría calificar. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango. Falta confirmar: . Revise la evidencia antes de decidir.",
         "palabras": 25,
         "cumple": [
           "edad",
           "DM2 (E11) de 1 año o más",
           "HbA1c en rango"
         ],
-        "faltan": [
-          "embarazo"
-        ]
+        "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
-      "discrepancias_con_reglas": [],
+      "discrepancias_con_reglas": [
+        "embarazo"
+      ],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 614,
+        "salida": 305,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "no_candidato"
@@ -5268,17 +5280,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 68 años.",
+          "cita": "68 años",
           "motivo": "68 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en marzo de 2010.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en marzo de 2010",
           "motivo": "DM2 diagnosticada hace 201 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 7,8 %.",
+          "cita": "HbA1c 7,8 %",
           "motivo": "HbA1c 7,8 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5288,17 +5300,17 @@
         },
         "renal": {
           "estado": "cumple",
-          "cita": "Enfermedad renal crónica etapa 5 en hemodiálisis trisemanal.",
+          "cita": "Enfermedad renal crónica etapa 5 en hemodiálisis trisemanal",
           "motivo": "La nota describe insuficiencia renal grave."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -5311,17 +5323,17 @@
         "glosa": "Diabetes mellitus tipo 2"
       },
       "aviso": null,
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 606,
+        "salida": 295,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "no_candidato"
@@ -5340,17 +5352,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 59 años.",
+          "cita": "59 años",
           "motivo": "59 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "DM2 diagnosticada en enero de 2021.",
+          "cita": "DM2 diagnosticada en enero de 2021",
           "motivo": "DM2 diagnosticada hace 71 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 9,6 %.",
+          "cita": "HbA1c 9,6 %",
           "motivo": "HbA1c 9,6 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5360,17 +5372,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 71 mL/min.",
+          "cita": "VFG estimada 71 mL/min",
           "motivo": "VFG 71 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "No usa insulina por ahora;",
+          "cita": "No usa insulina por ahora",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -5395,17 +5407,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 610,
+        "salida": 290,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "candidato"
@@ -5427,45 +5439,44 @@
       },
       "criterios": {
         "edad": {
-          "estado": "sin_info",
-          "cita": null,
-          "motivo": "La nota no indica la edad."
+          "estado": "cumple",
+          "cita": "48 años",
+          "motivo": "48 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2019.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2019",
           "motivo": "DM2 diagnosticada hace 89 meses."
         },
         "hba1c": {
-          "estado": "sin_info",
-          "cita": null,
-          "motivo": "La nota no informa HbA1c."
+          "estado": "cumple",
+          "cita": "Hb glicosilada 9,4 %",
+          "motivo": "HbA1c 9,4 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
           "estado": "no_cumple",
-          "cita": "Test de embarazo negativo.",
+          "cita": "Test de embarazo negativo",
           "motivo": "La nota descarta embarazo."
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 88 mL/min.",
+          "cita": "VFG estimada 88 mL/min",
           "motivo": "VFG 88 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
-      "resultado": "revisar",
+      "resultado": "candidato",
       "motivos": [
-        "Sin información: edad 40-75.",
-        "Sin información: HbA1c 7,5-10 %."
+        "Cumple las tres inclusiones y ninguna exclusión."
       ],
       "cie10": {
         "codigo": "E11",
@@ -5475,32 +5486,29 @@
         "aviso_id": "AV-PAC-909",
         "para": "MED-03",
         "paciente_id": "PAC-909",
-        "texto": "EST-01: PAC-909 podría calificar. Cumple DM2 (E11) de 1 año o más. Falta confirmar: edad, HbA1c en rango. Revise la evidencia antes de decidir.",
-        "palabras": 24,
+        "texto": "EST-01: PAC-909 podría ser candidato. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango; sin exclusiones en la nota. Revise la evidencia y decida si conversa con la persona.",
+        "palabras": 32,
         "cumple": [
-          "DM2 (E11) de 1 año o más"
-        ],
-        "faltan": [
           "edad",
+          "DM2 (E11) de 1 año o más",
           "HbA1c en rango"
-        ]
+        ],
+        "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
-      "citas_descartadas": [
-        {
-          "criterio": "edad",
-          "motivo": "La cita no aparece literalmente en la nota."
-        }
+      "citas_descartadas": [],
+      "discrepancias_con_reglas": [
+        "edad",
+        "hba1c"
       ],
-      "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 628,
+        "salida": 299,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "candidato"
@@ -5519,17 +5527,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 75 años.",
+          "cita": "75 años",
           "motivo": "75 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en febrero de 2014.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en febrero de 2014",
           "motivo": "DM2 diagnosticada hace 154 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 10,0 %.",
+          "cita": "HbA1c 10,0 %",
           "motivo": "HbA1c 10 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5539,17 +5547,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 45 mL/min.",
+          "cita": "VFG estimada 45 mL/min",
           "motivo": "VFG 45 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -5574,17 +5582,17 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 602,
+        "salida": 294,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "candidato"
@@ -5603,17 +5611,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 52 años.",
+          "cita": "52 años",
           "motivo": "52 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "sin_info",
-          "cita": "Diabetes mellitus tipo 2 de 6 meses de evolución.",
+          "cita": "Diabetes mellitus tipo 2 de 6 meses de evolución",
           "motivo": "DM2 mencionada sin fecha de diagnóstico."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 9,0 %.",
+          "cita": "HbA1c 9,0 %",
           "motivo": "HbA1c 9 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5623,17 +5631,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 99 mL/min.",
+          "cita": "VFG estimada 99 mL/min",
           "motivo": "VFG 99 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -5659,17 +5667,17 @@
           "DM2 (E11) de 1 año o más"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 596,
+        "salida": 283,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "no_candidato"
@@ -5688,17 +5696,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 61 años.",
+          "cita": "61 años",
           "motivo": "61 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2015.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2015",
           "motivo": "DM2 diagnosticada hace 134 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 8,5 %.",
+          "cita": "HbA1c 8,5 %",
           "motivo": "HbA1c 8,5 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5708,18 +5716,18 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 80 mL/min.",
+          "cita": "VFG estimada 80 mL/min",
           "motivo": "VFG 80 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "sin_info",
-          "cita": null,
-          "motivo": "La nota no menciona participación en otros estudios."
+          "cita": "Antecedente de participación en un estudio clínico, fecha no consignada",
+          "motivo": "Participó en otro estudio sin fecha de término clara."
         }
       },
       "resultado": "revisar",
@@ -5745,17 +5753,17 @@
           "otros estudios"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 608,
+        "salida": 299,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "revisar"
@@ -5774,12 +5782,12 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 57 años.",
+          "cita": "57 años",
           "motivo": "57 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2020.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en mayo de 2020",
           "motivo": "DM2 diagnosticada hace 79 meses."
         },
         "hba1c": {
@@ -5794,17 +5802,17 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 74 mL/min.",
+          "cita": "VFG estimada 74 mL/min",
           "motivo": "VFG 74 mL/min no es menor a 30."
         },
         "insulina": {
           "estado": "no_cumple",
-          "cita": "Sin insulina.",
+          "cita": "Sin insulina",
           "motivo": "No usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
@@ -5830,17 +5838,17 @@
           "HbA1c en rango"
         ]
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
       "discrepancias_con_reglas": [],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 610,
+        "salida": 278,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "revisar"
@@ -5859,17 +5867,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente hombre de 47 años.",
+          "cita": "47 años",
           "motivo": "47 años está entre 40 y 75."
         },
         "diagnostico": {
-          "estado": "sin_info",
-          "cita": "Diabetes tipo 2 descartada;",
-          "motivo": "DM2 mencionada sin fecha de diagnóstico."
+          "estado": "no_cumple",
+          "cita": "diabetes mellitus tipo 1 en 2015",
+          "motivo": "La diabetes registrada no es tipo 2."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 8,3 %.",
+          "cita": "HbA1c 8,3 %",
           "motivo": "HbA1c 8,3 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5879,55 +5887,56 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 101 mL/min.",
+          "cita": "VFG estimada 101 mL/min",
           "motivo": "VFG 101 mL/min no es menor a 30."
         },
         "insulina": {
-          "estado": "sin_info",
-          "cita": null,
-          "motivo": "La nota no permite saber si usa insulina."
+          "estado": "cumple",
+          "cita": "Usa bomba de insulina",
+          "motivo": "Usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
       "resultado": "revisar",
       "motivos": [
-        "Sin información: DM2 hace 1 año o más.",
-        "Sin información: uso de insulina."
+        "No cumple inclusión: DM2 hace 1 año o más.",
+        "Exclusión presente: uso de insulina.",
+        "Verificación cruzada: el extractor de reglas no confirma el descarte; se deriva a revisión humana."
       ],
       "cie10": {
-        "codigo": "E11",
-        "glosa": "Diabetes mellitus tipo 2"
+        "codigo": "E10",
+        "glosa": "Diabetes mellitus tipo 1"
       },
       "aviso": {
         "aviso_id": "AV-PAC-914",
         "para": "MED-02",
         "paciente_id": "PAC-914",
-        "texto": "EST-01: PAC-914 podría calificar. Cumple edad, HbA1c en rango. Falta confirmar: DM2 (E11) de 1 año o más, uso de insulina. Revise la evidencia antes de decidir.",
-        "palabras": 27,
+        "texto": "EST-01: PAC-914 podría calificar. Cumple edad, HbA1c en rango. Falta confirmar: . Revise la evidencia antes de decidir.",
+        "palabras": 18,
         "cumple": [
           "edad",
           "HbA1c en rango"
         ],
-        "faltan": [
-          "DM2 (E11) de 1 año o más",
-          "uso de insulina"
-        ]
+        "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
-      "discrepancias_con_reglas": [],
+      "discrepancias_con_reglas": [
+        "diagnostico",
+        "insulina"
+      ],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 609,
+        "salida": 288,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "no_candidato"
@@ -5946,17 +5955,17 @@
       "criterios": {
         "edad": {
           "estado": "cumple",
-          "cita": "Paciente mujer de 63 años.",
+          "cita": "63 años",
           "motivo": "63 años está entre 40 y 75."
         },
         "diagnostico": {
           "estado": "cumple",
-          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2017.",
+          "cita": "Diabetes mellitus tipo 2 diagnosticada en octubre de 2017",
           "motivo": "DM2 diagnosticada hace 110 meses."
         },
         "hba1c": {
           "estado": "cumple",
-          "cita": "HbA1c 8,4 %.",
+          "cita": "HbA1c 8,4 %",
           "motivo": "HbA1c 8,4 % está entre 7,5 y 10,0 %."
         },
         "embarazo": {
@@ -5966,23 +5975,24 @@
         },
         "renal": {
           "estado": "no_cumple",
-          "cita": "VFG estimada 70 mL/min.",
+          "cita": "VFG estimada 70 mL/min",
           "motivo": "VFG 70 mL/min no es menor a 30."
         },
         "insulina": {
-          "estado": "no_cumple",
-          "cita": "Medicamentos: metformina 1 g c/12 h, Lantus 20 UI en la noche.",
-          "motivo": "No usa insulina."
+          "estado": "cumple",
+          "cita": "Lantus 20 UI en la noche",
+          "motivo": "Usa insulina."
         },
         "otro_estudio": {
           "estado": "no_cumple",
-          "cita": "No participa en otros estudios clínicos.",
+          "cita": "No participa en otros estudios clínicos",
           "motivo": "No participa en otros estudios."
         }
       },
-      "resultado": "candidato",
+      "resultado": "revisar",
       "motivos": [
-        "Cumple las tres inclusiones y ninguna exclusión."
+        "Exclusión presente: uso de insulina.",
+        "Verificación cruzada: el extractor de reglas no confirma el descarte; se deriva a revisión humana."
       ],
       "cie10": {
         "codigo": "E11",
@@ -5992,8 +6002,8 @@
         "aviso_id": "AV-PAC-915",
         "para": "MED-03",
         "paciente_id": "PAC-915",
-        "texto": "EST-01: PAC-915 podría ser candidato. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango; sin exclusiones en la nota. Revise la evidencia y decida si conversa con la persona.",
-        "palabras": 32,
+        "texto": "EST-01: PAC-915 podría calificar. Cumple edad, DM2 (E11) de 1 año o más, HbA1c en rango. Falta confirmar: . Revise la evidencia antes de decidir.",
+        "palabras": 25,
         "cumple": [
           "edad",
           "DM2 (E11) de 1 año o más",
@@ -6001,17 +6011,19 @@
         ],
         "faltan": []
       },
-      "extractor": "simulado",
+      "extractor": "gemini",
       "respaldo": {
         "usado": false
       },
       "citas_descartadas": [],
-      "discrepancias_con_reglas": [],
+      "discrepancias_con_reglas": [
+        "insulina"
+      ],
       "tokens": {
-        "entrada": 0,
-        "salida": 0,
-        "desde_cache": false,
-        "modelo": "simulado-ok"
+        "entrada": 623,
+        "salida": 297,
+        "desde_cache": true,
+        "modelo": "gemini-3.5-flash-lite"
       },
       "conjunto": "adversarial",
       "etiqueta": "no_candidato"

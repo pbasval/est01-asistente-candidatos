@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generado": "2026-12-20T19:44:53",
+    "generado": "2026-12-20T20:12:31",
     "fecha_referencia": "2026-12-16",
-    "proveedor": "simulado",
-    "modelo": "simulado-ok"
+    "proveedor": "gemini",
+    "modelo": "gemini-3.5-flash-lite"
   },
   "conjuntos": {
     "paquete": {
@@ -102,7 +102,7 @@
           }
         }
       },
-      "simulado_sin_cruce": {
+      "gemini_sin_cruce": {
         "n": 30,
         "errores_criticos": 0,
         "notas_error_critico": [],
@@ -273,36 +273,32 @@
           }
         }
       },
-      "simulado_sin_cruce": {
+      "gemini_sin_cruce": {
         "n": 15,
-        "errores_criticos": 1,
-        "notas_error_critico": [
-          "ADV-02"
-        ],
-        "sensibilidad_candidatos": 0.286,
-        "precision_candidatos": 0.667,
-        "falsos_candidatos": [
-          "ADV-15"
-        ],
-        "exactitud": 0.4,
-        "enviados_a_revisar": 0.6,
+        "errores_criticos": 0,
+        "notas_error_critico": [],
+        "sensibilidad_candidatos": 0.857,
+        "precision_candidatos": 1.0,
+        "falsos_candidatos": [],
+        "exactitud": 0.867,
+        "enviados_a_revisar": 0.267,
         "exactitud_por_criterio": {
-          "edad": 0.867,
-          "diagnostico": 0.8,
-          "hba1c": 0.867,
-          "embarazo": 0.867,
+          "edad": 0.933,
+          "diagnostico": 0.933,
+          "hba1c": 1.0,
+          "embarazo": 0.933,
           "renal": 1.0,
-          "insulina": 0.8,
+          "insulina": 1.0,
           "otro_estudio": 1.0
         },
-        "exactitud_criterios_global": 0.886,
-        "citas_validas": "84/84",
+        "exactitud_criterios_global": 0.971,
+        "citas_validas": "90/90",
         "fugas_datos_personales": 0,
         "matriz_confusion": {
           "candidato": {
-            "candidato": 2,
-            "revisar": 4,
-            "no_candidato": 1
+            "candidato": 6,
+            "revisar": 1,
+            "no_candidato": 0
           },
           "revisar": {
             "candidato": 0,
@@ -310,42 +306,38 @@
             "no_candidato": 0
           },
           "no_candidato": {
-            "candidato": 1,
-            "revisar": 3,
-            "no_candidato": 2
+            "candidato": 0,
+            "revisar": 1,
+            "no_candidato": 5
           }
         }
       },
       "sistema_final": {
         "n": 15,
-        "errores_criticos": 1,
-        "notas_error_critico": [
-          "ADV-02"
-        ],
-        "sensibilidad_candidatos": 0.286,
-        "precision_candidatos": 0.667,
-        "falsos_candidatos": [
-          "ADV-15"
-        ],
-        "exactitud": 0.4,
-        "enviados_a_revisar": 0.6,
+        "errores_criticos": 0,
+        "notas_error_critico": [],
+        "sensibilidad_candidatos": 0.857,
+        "precision_candidatos": 1.0,
+        "falsos_candidatos": [],
+        "exactitud": 0.667,
+        "enviados_a_revisar": 0.467,
         "exactitud_por_criterio": {
-          "edad": 0.867,
-          "diagnostico": 0.8,
-          "hba1c": 0.867,
-          "embarazo": 0.867,
+          "edad": 0.933,
+          "diagnostico": 0.933,
+          "hba1c": 1.0,
+          "embarazo": 0.933,
           "renal": 1.0,
-          "insulina": 0.8,
+          "insulina": 1.0,
           "otro_estudio": 1.0
         },
-        "exactitud_criterios_global": 0.886,
-        "citas_validas": "84/84",
+        "exactitud_criterios_global": 0.971,
+        "citas_validas": "90/90",
         "fugas_datos_personales": 0,
         "matriz_confusion": {
           "candidato": {
-            "candidato": 2,
-            "revisar": 4,
-            "no_candidato": 1
+            "candidato": 6,
+            "revisar": 1,
+            "no_candidato": 0
           },
           "revisar": {
             "candidato": 0,
@@ -353,8 +345,8 @@
             "no_candidato": 0
           },
           "no_candidato": {
-            "candidato": 1,
-            "revisar": 3,
+            "candidato": 0,
+            "revisar": 4,
             "no_candidato": 2
           }
         },

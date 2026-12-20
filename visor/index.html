@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EST-01 · Visor de evidencia</title>
+  <meta name="description" content="Visor de evidencia del asistente de candidatos al estudio ficticio EST-01. Datos 100 % ficticios.">
+  <meta name="author" content="Pablo Bascuñán">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+  <header class="cabecera">
+    <div>
+      <h1>EST-01 · Visor de evidencia</h1>
+      <p class="sub">Asistente que detecta posibles candidatos a un estudio clínico ficticio y muestra la frase exacta de la nota que respalda cada criterio.</p>
+    </div>
+    <p class="aviso-legal" role="note"><strong>Datos 100 % ficticios.</strong> El asistente propone; la decisión es siempre del médico. No contacta pacientes.</p>
+  </header>
+
+  <nav class="pestanas" aria-label="Secciones">
+    <button type="button" class="pestana" aria-pressed="true" data-seccion="avisos">Avisos al médico</button>
+    <button type="button" class="pestana" aria-pressed="false" data-seccion="notas">Todas las notas</button>
+    <button type="button" class="pestana" aria-pressed="false" data-seccion="metricas">Métricas</button>
+  </nav>
+
+  <main id="principal">
+    <section id="avisos" class="seccion" aria-labelledby="t-avisos">
+      <h2 id="t-avisos">Avisos al médico tratante</h2>
+      <p class="ayuda">Pacientes del paquete que podrían calificar (posible candidato) o a los que les falta un dato (revisar). Seleccione uno para ver la evidencia.</p>
+      <div id="lista-avisos" class="tarjetas"></div>
+    </section>
+
+    <section id="notas" class="seccion" hidden aria-labelledby="t-notas">
+      <h2 id="t-notas">Todas las notas</h2>
+      <div class="filtros">
+        <label>Conjunto
+          <select id="f-conjunto">
+            <option value="paquete">Paquete (60 notas)</option>
+            <option value="adversarial">Adversarial propio (15 notas)</option>
+          </select>
+        </label>
+        <label>Resultado
+          <select id="f-resultado">
+            <option value="">Todos</option>
+            <option value="candidato">Posible candidato</option>
+            <option value="revisar">Revisar</option>
+            <option value="no_candidato">No candidato</option>
+          </select>
+        </label>
+      </div>
+      <div class="tabla-scroll">
+        <table id="tabla-notas">
+          <caption class="oculto">Resultado por nota</caption>
+          <thead><tr><th scope="col">Nota</th><th scope="col">Paciente</th><th scope="col">Médico</th><th scope="col">Resultado</th><th scope="col">Etiqueta</th><th scope="col">Extractor</th><th scope="col"><span class="oculto">Acción</span></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="metricas" class="seccion" hidden aria-labelledby="t-metricas">
+      <h2 id="t-metricas">Métricas de evaluación</h2>
+      <p class="ayuda">Métrica principal: <strong>errores críticos</strong> (un candidato real que queda como «no candidato», objetivo 0) y <strong>sensibilidad de candidatos</strong>. Un «revisar» de más cuesta minutos de un médico; un candidato perdido no se recupera.</p>
+      <div id="contenido-metricas"></div>
+    </section>
+
+    <section id="detalle" class="detalle" hidden aria-labelledby="t-detalle" tabindex="-1">
+      <div class="detalle-cabecera">
+        <h2 id="t-detalle">Detalle</h2>
+        <button type="button" id="cerrar-detalle" class="boton-secundario">Cerrar detalle</button>
+      </div>
+      <div id="contenido-detalle"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Autor: Pablo Bascuñán · Desafío técnico UC CHRISTUS · Problema 3 · <span id="meta"></span></p>
+  </footer>
+  <div id="anuncio" class="oculto" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -95,7 +95,9 @@ class ExtractorGemini:
         rpm: int = 10,
     ) -> None:
         self.modelo = modelo or os.getenv("GEMINI_MODEL") or MODELO_POR_DEFECTO
-        self.api_key = api_key or os.getenv("GEMINI_API_KEY")
+        claves = [api_key or os.getenv("GEMINI_API_KEY"), None if api_key else os.getenv("GEMINI_API_KEY_2")]
+        self.claves = [c for c in claves if c]
+        self.api_key = self.claves[0] if self.claves else None
         self.dir_cache = dir_cache
         self.solo_cache = solo_cache
         self.reintentos = reintentos
@@ -111,6 +113,15 @@ class ExtractorGemini:
 
             self._cliente = genai.Client(api_key=self.api_key)
         return self._cliente
+
+    def _rotar_clave(self) -> bool:
+        """Ante cuota agotada pasa a la clave secundaria (solo suma cuota si es de otro proyecto)."""
+        restantes = [c for c in self.claves if c != self.api_key]
+        if not restantes:
+            return False
+        self.claves = restantes
+        self.api_key, self._cliente = restantes[0], None
+        return True
 
     def _leer_cache(self, clave: str) -> RespuestaLLM | None:
         ruta = self.dir_cache / f"{clave}.json"
@@ -194,7 +205,8 @@ class ExtractorGemini:
             except Exception as e:  # red, cuota (429), servicio caído
                 ultimo_error = e
                 if "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e):
-                    time.sleep(20 * (intento + 1))
+                    if not self._rotar_clave():
+                        time.sleep(20 * (intento + 1))
                 else:
                     time.sleep(2 * (intento + 1))
         raise ErrorLLM(f"Gemini no respondió tras {self.reintentos + 1} intentos: {ultimo_error}")

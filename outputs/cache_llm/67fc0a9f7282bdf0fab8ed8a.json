@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 7 de diciembre de 2026. Paciente hombre de 63 años. Antecedentes: Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019, hipertensión arterial. Exámenes recientes: HbA1c 7,6 %, colesterol LDL 96 mg/dL. Función renal: creatinina 1,0 mg/dL, VFG estimada 98 mL/min. No participa en otros estudios clínicos. Peso estable en los últimos controles. Se refuerzan hábitos de alimentación y actividad física. Pies sin lesiones al examen físico. Datos de contacto: [NOMBRE], teléfono [TELEFONO].\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "63 años",
+      "anios": 63
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en noviembre de 2019",
+      "tipo": "tipo_2",
+      "anio": 2019,
+      "mes": 11,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 7,6 %",
+      "valor": 7.6
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 98 mL/min",
+      "vfg": 98.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": null,
+      "estado": null
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 669,
+  "tokens_salida": 287
+}

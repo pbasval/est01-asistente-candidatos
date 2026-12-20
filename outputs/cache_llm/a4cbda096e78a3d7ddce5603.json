@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl 10/12/2026. Pcte. hombre, 62 años. DM2 dg. en 2017, HTA. HbA1c: 8.1%. TFG 84 ml/min. Tto: metformina 850 mg c/12 h, sitagliptina 100 mg/día. Niega uso de insulina. No ha participado en ensayos clínicos.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "62 años",
+      "anios": 62
+    },
+    "diagnostico": {
+      "cita": "DM2 dg. en 2017",
+      "tipo": "tipo_2",
+      "anio": 2017,
+      "mes": null,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c: 8.1%",
+      "valor": 8.1
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "TFG 84 ml/min",
+      "vfg": 84.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "Niega uso de insulina",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "No ha participado en ensayos clínicos",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 629,
+  "tokens_salida": 287
+}

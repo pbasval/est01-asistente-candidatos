@@ -1,0 +1,43 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "version_prompt": "v1",
+  "entrada_enviada": "Nota clínica anonimizada:\n<<<\nControl ambulatorio del 8 de noviembre de 2026. Paciente hombre de 45 años. Antecedentes: Diabetes mellitus tipo 2 diagnosticada en julio de 2023, hipertensión arterial. Exámenes recientes: HbA1c 9,0 %, colesterol LDL 115 mg/dL. Función renal: creatinina 1,2 mg/dL, VFG estimada 102 mL/min. Medicamentos: metformina 1000 mg cada 12 horas, linagliptina 5 mg diarios, losartán 50 mg diarios. Sin insulina. No participa en otros estudios clínicos. Presión arterial controlada en la consulta. Sin síntomas nuevos desde el último control. Se solicitan exámenes de rutina para el próximo control.\n>>>",
+  "salida": {
+    "edad": {
+      "cita": "45 años",
+      "anios": 45
+    },
+    "diagnostico": {
+      "cita": "Diabetes mellitus tipo 2 diagnosticada en julio de 2023",
+      "tipo": "tipo_2",
+      "anio": 2023,
+      "mes": 7,
+      "anios_atras": null
+    },
+    "hba1c": {
+      "cita": "HbA1c 9,0 %",
+      "valor": 9.0
+    },
+    "embarazo": {
+      "cita": null,
+      "estado": null
+    },
+    "renal": {
+      "cita": "VFG estimada 102 mL/min",
+      "vfg": 102.0,
+      "grave_explicita": null
+    },
+    "insulina": {
+      "cita": "Sin insulina.",
+      "estado": "no_usa"
+    },
+    "otro_estudio": {
+      "cita": "No participa en otros estudios clínicos.",
+      "estado": "no_participa",
+      "anio_fin": null,
+      "mes_fin": null
+    }
+  },
+  "tokens_entrada": 701,
+  "tokens_salida": 292
+}
