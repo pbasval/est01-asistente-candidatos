@@ -1,17 +1,20 @@
 :root {
-  --nav-bg: #0f2d52;
-  --nav-borde: #1e3a5f;
-  --fondo: #f8fafc;
+  /* Paleta institucional Red de Salud UC CHRISTUS (morado, azul UC y neutros clínicos) */
+  --nav-bg: #671e75;
+  --nav-borde: #4e1559;
+  --fondo: #f7f8fa;
   --superficie: #ffffff;
-  --superficie-suave: #f1f5f9;
-  --texto: #0f172a;
-  --suave: #475569;
-  --tenue: #64748b;
-  --borde: #e2e8f0;
-  --borde-fuerte: #cbd5e1;
-  --acento: #0f4c81;
-  --acento-hover: #0b3a63;
-  --acento-suave: #eff6ff;
+  --superficie-suave: #f1f3f6;
+  --texto: #121416;
+  --suave: #4b5563;
+  --tenue: #6b7280;
+  --borde: #e2e5ec;
+  --borde-fuerte: #cbd1dc;
+  --acento: #2365b8;
+  --acento-hover: #1a4f94;
+  --acento-suave: #eef5fc;
+  --acento-borde: #c5dcf7;
+  --morado-suave: #f5eef7;
 
   --ok: #166534;
   --ok-fondo: #ecfdf5;
@@ -276,7 +279,7 @@ h1, h2, h3, h4 {
 .filtros select:focus {
   border-color: var(--acento);
   outline: none;
-  box-shadow: 0 0 0 2px rgba(15, 76, 129, 0.14);
+  box-shadow: 0 0 0 2px rgba(35, 101, 184, 0.18);
 }
 
 .chips-filtro {
@@ -334,8 +337,8 @@ h1, h2, h3, h4 {
 }
 
 .caso-item[aria-current="true"] {
-  background: var(--acento-suave);
-  border-left-color: var(--acento);
+  background: var(--morado-suave);
+  border-left-color: var(--nav-bg);
 }
 
 .caso-fila-top {
@@ -430,7 +433,7 @@ h1, h2, h3, h4 {
 
 .bloque-aviso {
   background: var(--acento-suave);
-  border: 1px solid #bfdbfe;
+  border: 1px solid var(--acento-borde);
   border-left: 3px solid var(--acento);
   border-radius: 6px;
   padding: 0.85rem 1rem;
@@ -665,7 +668,7 @@ td.num {
 }
 
 tr.fila-destacada {
-  background: var(--acento-suave);
+  background: var(--morado-suave);
 }
 
 tr.fila-destacada th,
