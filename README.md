@@ -39,7 +39,9 @@ Salidas en `outputs/`: `resultados.json` (por nota: criterios, citas, resultado,
 
 ---
 
-## Arquitectura
+## 1. Arquitectura elegida y modelo de priorización
+
+### Arquitectura
 
 ```mermaid
 flowchart LR
@@ -85,9 +87,13 @@ flowchart LR
 - Insulina: cuenta el uso actual. Una lista de medicamentos sin insulina equivale a «no usa» (así lo indica `criterios_EST-01.md`).
 - Si hay varios valores de HbA1c, vale el más reciente.
 
----
+### Modelo de priorización: qué error importa más
 
-## Privacidad (R6, CA3)
+**Métrica principal: errores críticos** (candidato real que queda como «no candidato», objetivo 0) y **sensibilidad de candidatos**. El costo de los errores es asimétrico: un candidato perdido no se recupera, mientras que un «revisar» de más cuesta un par de minutos de un médico. Por eso también reporto la proporción enviada a revisar, que es el costo de esa prudencia. Como complemento: exactitud por paciente, exactitud por criterio, citas literales y fugas de datos personales.
+
+Esa priorización gobierna el diseño: ante la duda se prefiere «revisar» (R5), un «no candidato» exige cita verificada, y la verificación cruzada frena cualquier descarte que el segundo extractor no confirme.
+
+### Privacidad por construcción (R6, CA3)
 
 - El texto se anonimiza **antes** de cualquier otro paso. Las 10 notas con datos inventados quedan con `[NOMBRE]`, `[TELEFONO]`, `[CORREO]`, `[RUT]`.
 - El cliente de Gemini **se niega a enviar** un texto en el que aún detecte datos personales (defensa en profundidad).
@@ -96,15 +102,17 @@ flowchart LR
 - En el nivel gratuito, Google puede usar lo enviado para mejorar sus productos. Por eso solo viaja texto ficticio y ya anonimizado; con datos reales correspondería el nivel pagado (que no se usa para entrenar) o un modelo local.
 - La clave vive solo en `.env`, ignorado por git.
 
+### Costo
+
+`gemini-3.5-flash-lite`, nivel gratuito: **US$ 0**. Promedio por nota: 686 tokens de entrada y 295 de salida. Al precio del nivel pagado serían **≈US$ 0,00094 por nota (≈US$ 0,94 cada 1.000 notas)**.
+
 ---
 
-## Evaluación (R8, CA1, CA7)
+## 2. Cómo validé los casos límite y probé el flujo completo
 
-### Métrica elegida y por qué
+Validé en tres capas: (a) evaluación etiquetada contra el paquete y contra un conjunto adversarial propio, (b) explicación caso por caso de los errores, y (c) pruebas automáticas sin red para cada criterio de aceptación (CA1–CA7) y para los casos límite.
 
-**Métrica principal: errores críticos** (candidato real que queda como «no candidato», objetivo 0) y **sensibilidad de candidatos**. El costo de los errores es asimétrico: un candidato perdido no se recupera, mientras que un «revisar» de más cuesta un par de minutos de un médico. Por eso también reporto la proporción enviada a revisar, que es el costo de esa prudencia. Como complemento: exactitud por paciente, exactitud por criterio, citas literales y fugas de datos personales.
-
-### Paquete del desafío (30 notas etiquetadas: 10 candidatos, 14 no candidatos, 6 revisar)
+### Resultados en el paquete del desafío (30 notas etiquetadas: 10 candidatos, 14 no candidatos, 6 revisar)
 
 | Variante | Errores críticos | Sensibilidad candidatos | Exactitud | Criterios correctos | Enviados a revisar | Citas literales |
 |---|---|---|---|---|---|---|
@@ -128,32 +136,31 @@ Las 60 notas del paquete siguen casi la misma plantilla, así que un buen extrac
 
 Lectura: Gemini entiende abreviaturas, «insulina suspendida», el valor de HbA1c más reciente, «Lantus» como insulina y «gestante» como embarazo, donde las reglas fallan. La verificación cruzada baja la exactitud de 87 % a 67 % porque manda a «revisar» tres descartes correctos que las reglas no supieron confirmar: es el precio, deliberado, de que ningún candidato se pierda por un error del modelo.
 
-### Costo
-
-`gemini-3.5-flash-lite`, nivel gratuito: **US$ 0**. Promedio por nota: 686 tokens de entrada y 295 de salida. Al precio del nivel pagado serían **≈US$ 0,00094 por nota (≈US$ 0,94 cada 1.000 notas)**.
-
 ### Errores explicados
 
 El listado completo está en [`outputs/errores.md`](outputs/errores.md).
 
 #### Error 1 · ADV-04: edad escrita en palabras → «revisar» (esperado: candidato)
+
 La nota dice «Paciente mujer de sesenta y dos años». Mi prompt pide la edad «escrita con números» y además `citas.py` exige que el número esté escrito en la cita, así que el criterio queda «sin información». Al faltar la edad, tampoco se puede saber si aplica el criterio de embarazo. **Es un error seguro:** termina en revisar, no en descarte. Mejora posible: normalizar números escritos en palabras antes de verificar.
 
 #### Error 2 · ADV-11: «6 meses de evolución» → «revisar» (esperado: no candidato)
+
 El esquema solo tiene año, mes o «años atrás». Gemini citó bien «Diabetes mellitus tipo 2 de 6 meses de evolución», pero no tenía campo para los meses y el criterio quedó «sin información». Mejora: agregar `meses_atras` al esquema. Otra vez el error cae del lado seguro.
 
 #### Error 3 · ADV-15 (también ADV-06 y ADV-14): la verificación cruzada frena un descarte correcto
+
 En ADV-15 Gemini reconoce que «Lantus 20 UI en la noche» es insulina y descarta correctamente. El extractor de reglas no conoce el nombre comercial y no confirma el descarte, así que el sistema final lo manda a «revisar». Es el comportamiento diseñado: preferí perder exactitud antes que arriesgar un candidato. Si con más datos el modelo demuestra ser confiable, la verificación cruzada se puede desactivar (`verificacion_cruzada=False`).
 
 #### Error de la línea base · NOTA-035 y NOTA-052 (regla simple)
+
 «Participó en un estudio que terminó en enero de 2025» contiene la palabra «particip», y la regla simple lo trata como exclusión: descarta a dos candidatos reales. El sistema lee la fecha y ve que pasaron más de 6 meses.
 
 #### Error del extractor de reglas · ADV-02
+
 «Insulina glargina suspendida en marzo de 2025» activa el patrón de insulina y descarta a un candidato: es el único error crítico de todas las variantes que usan reglas. Gemini entiende que la insulina fue suspendida.
 
----
-
-## Cómo lo probé
+### Pruebas automáticas y casos límite
 
 83 pruebas automáticas (`python -m pytest -q`), todas sin red:
 
@@ -168,9 +175,7 @@ En ADV-15 Gemini reconoce que «Lantus 20 UI en la noche» es insulina y descart
 | CA7 | Este README, verificado por `test_evaluacion.py`. |
 | Otros | Trampas del paquete (embarazo a los 50, estudio terminado vs. actual, DM1, «en control regular», VFG 28, sin función renal), límites exactos de edad, HbA1c, VFG y fechas, IA caída con respaldo, rotación de clave ante cuota agotada, verificación cruzada y nota vacía. |
 
----
-
-## Demo: visor de evidencia
+### Demo: visor de evidencia
 
 `visor/` es una página estática (HTML, CSS y JavaScript sin dependencias) publicada en Vercel. No llama a la IA ni expone claves: lee los JSON ya calculados, y dos pruebas verifican que son idénticos a `outputs/` y que no contienen datos personales.
 
@@ -182,24 +187,7 @@ Los botones «Acepta evaluar / Visto / Descarta» registran la acción en el nav
 
 El enunciado deja fuera de alcance una interfaz elaborada: el visor no es el producto, es una forma de revisar la evidencia sin instalar nada. Es accesible (navegación con teclado, foco visible y estados con texto, no solo color).
 
----
-
-## Uso de IA en el desarrollo
-
-Construí el proyecto con Cursor en modo agente, usando sus modelos en selección automática. Mi trabajo fue definir la arquitectura y los criterios de seguridad, darle contexto, revisar cada paso y decidir. Detalle en [`docs/uso_ia.md`](docs/uso_ia.md).
-
-- **Contexto que le di:** reglas de proyecto versionadas en [`.cursor/rules/`](.cursor/rules/) (privacidad, dominio EST-01, código y pruebas), el enunciado y los datos del paquete.
-- **Cómo validé:** cada fase terminó con pruebas en verde antes del commit. Comparé el extractor de reglas contra las 30 etiquetas criterio a criterio antes de usar el LLM, y cada respuesta de Gemini pasa por la verificación literal.
-- **Qué hizo mal la IA y cómo lo detecté:**
-  1. El primer separador de oraciones cortaba los decimales con punto («8.4»). Lo detecté al revisar el código y quedó con prueba.
-  2. Al planificar propuso ocultar RUT validando el dígito verificador. El `LEEME.txt` dice que los RUT tienen DV inválido: se detectan por formato y hay una prueba con DV inválido.
-  3. Dejó `gemini-2.5-flash` como modelo por defecto. Probé el catálogo con dos claves reales y ese modelo está retirado para usuarios nuevos y los Flash solo dan ≈20 consultas/día; cambié a `gemini-3.5-flash-lite`.
-  4. La primera versión de la rotación de claves alternaba entre ambas indefinidamente; lo vi en revisión y quedó con prueba.
-- **Qué no delegué:** los criterios de seguridad (cita literal, número en la cita, verificación cruzada, «sin información» ≠ «no cumple»), la métrica y las etiquetas del conjunto adversarial.
-
----
-
-## Qué dejé fuera y límites
+### Qué dejé fuera y límites
 
 - **Solo 30 etiquetas.** Ajusté el extractor de reglas mirando esas notas, así que su 100 % está sobreajustado al formato del paquete. Por eso el conjunto adversarial pesa en mis conclusiones, aunque también es pequeño (15 notas) y lo etiqueté yo.
 - **Números en palabras y plazos en meses** quedan en «revisar» (errores 1 y 2).
@@ -208,7 +196,22 @@ Construí el proyecto con Cursor en modo agente, usando sus modelos en selecció
 - **Sin contacto al paciente** (fuera de alcance y contrario a R7).
 - El anonimizador está probado con los formatos del paquete y algunos más; un nombre sin palabra que lo anteceda («Datos de contacto:», «Sra.»…) podría no detectarse. Con datos reales sumaría un modelo de reconocimiento de entidades.
 
-## Estructura
+---
+
+## 3. Qué herramientas de IA usé y qué corregí manualmente
+
+Construí el proyecto con Cursor en modo agente, usando sus modelos en selección automática. El LLM del producto es Gemini (`gemini-3.5-flash-lite`, nivel gratuito). Mi trabajo fue definir la arquitectura y los criterios de seguridad, darle contexto, revisar cada paso y decidir. Detalle en [`docs/uso_ia.md`](docs/uso_ia.md).
+
+- **Contexto que le di:** reglas de proyecto versionadas en [`.cursor/rules/`](.cursor/rules/) (privacidad, dominio EST-01, código y pruebas), el enunciado y los datos del paquete.
+- **Cómo validé lo que proponía:** cada fase terminó con pruebas en verde antes del commit. Comparé el extractor de reglas contra las 30 etiquetas criterio a criterio antes de usar el LLM, y cada respuesta de Gemini pasa por la verificación literal.
+- **Qué hizo mal la IA y cómo lo detecté y corregí manualmente:**
+  1. El primer separador de oraciones cortaba los decimales con punto («8.4»). Lo detecté al revisar el código y quedó con prueba.
+  2. Al planificar propuso ocultar RUT validando el dígito verificador. El `LEEME.txt` dice que los RUT tienen DV inválido: se detectan por formato y hay una prueba con DV inválido.
+  3. Dejó `gemini-2.5-flash` como modelo por defecto. Probé el catálogo con dos claves reales y ese modelo está retirado para usuarios nuevos y los Flash solo dan ≈20 consultas/día; cambié a `gemini-3.5-flash-lite`.
+  4. La primera versión de la rotación de claves alternaba entre ambas indefinidamente; lo vi en revisión y quedó con prueba.
+- **Qué no delegué:** los criterios de seguridad (cita literal, número en la cita, verificación cruzada, «sin información» ≠ «no cumple»), la métrica y las etiquetas del conjunto adversarial.
+
+### Estructura del repositorio
 
 ```
 src/est01/        código del asistente
