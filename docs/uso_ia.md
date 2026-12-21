@@ -4,10 +4,9 @@ Herramienta: Cursor en modo agente, con selección automática de modelos. El LL
 
 ## Cómo trabajé
 
-1. **Elección del problema.** Analicé los seis problemas con la IA, cruzando impacto para UC CHRISTUS, encaje con mi perfil (IA generativa, QA, GCP) y competencia esperada.
-2. **Plan antes de código.** Pedí un plan por fases con criterios de aceptación y trampas del paquete identificadas leyendo las 60 notas y las 30 etiquetas.
-3. **Reglas de proyecto** (`.cursor/rules/`): privacidad, dominio EST-01, convenciones de código y pruebas. Le dan a la IA el mismo contexto en cada paso.
-4. **Fases cortas con pruebas.** Cada fase terminó con `pytest` en verde y un commit.
+1. **Plan antes de código.** Definí un plan por fases con criterios de aceptación y trampas del paquete identificadas leyendo las 60 notas y las 30 etiquetas.
+2. **Reglas de proyecto** (`.cursor/rules/`): privacidad, dominio EST-01, convenciones de código y pruebas. Le dan a la IA el mismo contexto en cada paso.
+3. **Fases cortas con pruebas.** Cada fase terminó con `pytest` en verde y un commit.
 
 ## Prompts clave (resumidos)
 

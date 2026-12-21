@@ -208,12 +208,6 @@ Construí el proyecto con Cursor en modo agente, usando sus modelos en selecció
 - **Sin contacto al paciente** (fuera de alcance y contrario a R7).
 - El anonimizador está probado con los formatos del paquete y algunos más; un nombre sin palabra que lo anteceda («Datos de contacto:», «Sra.»…) podría no detectarse. Con datos reales sumaría un modelo de reconocimiento de entidades.
 
-## Pregunta del Build Day
-
-> Muestra una nota donde tu asistente se equivoca y explica por qué la decisión final no debe ser suya.
-
-ADV-15: «Lantus 20 UI en la noche». Un componente entendió que es insulina y otro no. El sistema no sabe cuál tiene razón, y por diseño no decide: muestra la evidencia y le pide al médico que la mire. El médico conoce el contexto clínico (si la insulina se suspendió ayer, si el paciente está en control con endocrinología, si la nota está desactualizada), y el asistente solo ve un párrafo. Por eso propone, y la persona decide.
-
 ## Estructura
 
 ```
