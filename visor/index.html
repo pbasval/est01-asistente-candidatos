@@ -3,79 +3,146 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EST-01 · Visor de evidencia</title>
-  <meta name="description" content="Visor de evidencia del asistente de candidatos al estudio ficticio EST-01. Datos 100 % ficticios.">
+  <title>EST-01 · Asistente de Candidatos</title>
+  <meta name="description" content="Visor de evidencia del asistente de candidatos al estudio clínico ficticio EST-01. Datos 100 % ficticios.">
   <meta name="author" content="Pablo Bascuñán">
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
   <a class="saltar" href="#principal">Saltar al contenido</a>
-  <header class="cabecera">
-    <div>
-      <h1>EST-01 · Visor de evidencia</h1>
-      <p class="sub">Asistente que detecta posibles candidatos a un estudio clínico ficticio y muestra la frase exacta de la nota que respalda cada criterio.</p>
+
+  <header class="barra-superior">
+    <div class="barra-interior">
+      <div class="marca">
+        <span class="marca-codigo">EST-01</span>
+        <div class="marca-texto">
+          <h1>Asistente de Candidatos</h1>
+          <p class="marca-sub">Evidencia literal por criterio · Decisión clínica humana</p>
+        </div>
+      </div>
+
+      <nav class="pestanas" aria-label="Secciones">
+        <button type="button" class="pestana" aria-pressed="true" data-seccion="avisos">
+          Avisos al médico <span class="contador" id="cont-avisos">0</span>
+        </button>
+        <button type="button" class="pestana" aria-pressed="false" data-seccion="notas">
+          Todas las notas <span class="contador" id="cont-notas">0</span>
+        </button>
+        <button type="button" class="pestana" aria-pressed="false" data-seccion="metricas">
+          Métricas
+        </button>
+      </nav>
+
+      <div class="aviso-ficticio" role="note" title="El asistente propone; la decisión es siempre del médico. No contacta pacientes.">
+        Datos 100 % ficticios
+      </div>
     </div>
-    <p class="aviso-legal" role="note"><strong>Datos 100 % ficticios.</strong> El asistente propone; la decisión es siempre del médico. No contacta pacientes.</p>
   </header>
 
-  <nav class="pestanas" aria-label="Secciones">
-    <button type="button" class="pestana" aria-pressed="true" data-seccion="avisos">Avisos al médico</button>
-    <button type="button" class="pestana" aria-pressed="false" data-seccion="notas">Todas las notas</button>
-    <button type="button" class="pestana" aria-pressed="false" data-seccion="metricas">Métricas</button>
-  </nav>
+  <main id="principal" class="contenedor">
+    <!-- SECCIÓN 1: BANDEJA DE AVISOS (MAESTRO-DETALLE) -->
+    <section id="avisos" class="seccion seccion-bandeja" aria-labelledby="t-avisos">
+      <h2 id="t-avisos" class="oculto">Bandeja de avisos al médico tratante</h2>
+      <div class="bandeja">
+        <aside class="bandeja-lista" aria-label="Lista de avisos">
+          <div class="bandeja-controles">
+            <label class="campo-buscar">
+              <span class="oculto">Buscar por paciente, médico o nota</span>
+              <input type="search" id="buscar-aviso" placeholder="Buscar PAC-###, médico o nota..." autocomplete="off">
+            </label>
+            <div class="chips-filtro" role="group" aria-label="Filtrar avisos por estado">
+              <button type="button" class="chip" aria-pressed="true" data-filtro-aviso="">Todos</button>
+              <button type="button" class="chip" aria-pressed="false" data-filtro-aviso="candidato">Candidatos</button>
+              <button type="button" class="chip" aria-pressed="false" data-filtro-aviso="revisar">Revisar</button>
+            </div>
+          </div>
+          <div id="lista-avisos" class="lista-casos" role="list"></div>
+        </aside>
 
-  <main id="principal">
-    <section id="avisos" class="seccion" aria-labelledby="t-avisos">
-      <h2 id="t-avisos">Avisos al médico tratante</h2>
-      <p class="ayuda">Pacientes del paquete que podrían calificar (posible candidato) o a los que les falta un dato (revisar). Seleccione uno para ver la evidencia.</p>
-      <div id="lista-avisos" class="tarjetas"></div>
+        <article class="bandeja-detalle" id="panel-aviso" aria-label="Ficha del caso seleccionado">
+          <div class="estado-vacio">Seleccione un caso de la bandeja para revisar su evidencia clínica.</div>
+        </article>
+      </div>
     </section>
 
+    <!-- SECCIÓN 2: TODAS LAS NOTAS -->
     <section id="notas" class="seccion" hidden aria-labelledby="t-notas">
-      <h2 id="t-notas">Todas las notas</h2>
-      <div class="filtros">
-        <label>Conjunto
-          <select id="f-conjunto">
-            <option value="paquete">Paquete (60 notas)</option>
-            <option value="adversarial">Adversarial propio (15 notas)</option>
-          </select>
-        </label>
-        <label>Resultado
-          <select id="f-resultado">
-            <option value="">Todos</option>
-            <option value="candidato">Posible candidato</option>
-            <option value="revisar">Revisar</option>
-            <option value="no_candidato">No candidato</option>
-          </select>
-        </label>
+      <div class="seccion-cabecera">
+        <div>
+          <h2 id="t-notas">Todas las notas evaluadas</h2>
+          <p class="ayuda">Explore el conjunto completo del paquete y el conjunto adversarial propio.</p>
+        </div>
+        <div class="filtros">
+          <label>Conjunto
+            <select id="f-conjunto">
+              <option value="paquete">Paquete (60 notas)</option>
+              <option value="adversarial">Adversarial propio (15 notas)</option>
+            </select>
+          </label>
+          <label>Resultado
+            <select id="f-resultado">
+              <option value="">Todos</option>
+              <option value="candidato">Posible candidato</option>
+              <option value="revisar">Revisar</option>
+              <option value="no_candidato">No candidato</option>
+            </select>
+          </label>
+          <label>Buscar
+            <input type="search" id="f-buscar" placeholder="PAC-###, NOTA-### o médico" autocomplete="off">
+          </label>
+        </div>
       </div>
+
       <div class="tabla-scroll">
         <table id="tabla-notas">
           <caption class="oculto">Resultado por nota</caption>
-          <thead><tr><th scope="col">Nota</th><th scope="col">Paciente</th><th scope="col">Médico</th><th scope="col">Resultado</th><th scope="col">Etiqueta</th><th scope="col">Extractor</th><th scope="col"><span class="oculto">Acción</span></th></tr></thead>
+          <thead>
+            <tr>
+              <th scope="col">Nota</th>
+              <th scope="col">Paciente</th>
+              <th scope="col">Médico</th>
+              <th scope="col">Resultado</th>
+              <th scope="col">Etiqueta</th>
+              <th scope="col">Extractor</th>
+              <th scope="col"><span class="oculto">Acción</span></th>
+            </tr>
+          </thead>
           <tbody></tbody>
         </table>
       </div>
     </section>
 
+    <!-- SECCIÓN 3: MÉTRICAS -->
     <section id="metricas" class="seccion" hidden aria-labelledby="t-metricas">
-      <h2 id="t-metricas">Métricas de evaluación</h2>
-      <p class="ayuda">Métrica principal: <strong>errores críticos</strong> (un candidato real que queda como «no candidato», objetivo 0) y <strong>sensibilidad de candidatos</strong>. Un «revisar» de más cuesta minutos de un médico; un candidato perdido no se recupera.</p>
-      <div id="contenido-metricas"></div>
-    </section>
-
-    <section id="detalle" class="detalle" hidden aria-labelledby="t-detalle" tabindex="-1">
-      <div class="detalle-cabecera">
-        <h2 id="t-detalle">Detalle</h2>
-        <button type="button" id="cerrar-detalle" class="boton-secundario">Cerrar detalle</button>
+      <div class="seccion-cabecera">
+        <div>
+          <h2 id="t-metricas">Métricas de evaluación</h2>
+          <p class="ayuda">Métrica principal: <strong>errores críticos</strong> (candidato real descartado, objetivo 0) y <strong>sensibilidad de candidatos</strong>. Un «revisar» de más cuesta minutos de un médico; un candidato perdido no se recupera.</p>
+        </div>
       </div>
-      <div id="contenido-detalle"></div>
+      <div id="kpis-metricas" class="kpis"></div>
+      <div id="contenido-metricas"></div>
     </section>
   </main>
 
+  <!-- PANEL LATERAL (DRAWER) PARA VER DETALLE DESDE "TODAS LAS NOTAS" -->
+  <div id="drawer-fondo" class="drawer-fondo" hidden>
+    <section id="detalle" class="drawer" role="dialog" aria-modal="true" aria-labelledby="t-detalle" tabindex="-1">
+      <div class="drawer-cabecera">
+        <h2 id="t-detalle">Evidencia clínica</h2>
+        <button type="button" id="cerrar-detalle" class="boton-secundario">Cerrar</button>
+      </div>
+      <div id="contenido-detalle" class="drawer-cuerpo"></div>
+    </section>
+  </div>
+
   <footer class="pie">
-    <p>Autor: Pablo Bascuñán · Desafío técnico UC CHRISTUS · Problema 3 · <span id="meta"></span></p>
+    <div class="pie-interior">
+      <span>Pablo Bascuñán · Desafío técnico UC CHRISTUS · Problema 3</span>
+      <span id="meta"></span>
+    </div>
   </footer>
+
   <div id="anuncio" class="oculto" aria-live="polite"></div>
   <script src="app.js"></script>
 </body>

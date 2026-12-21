@@ -23,7 +23,7 @@ python -m venv .venv
 .venv\Scripts\activate            # Windows  (Linux/Mac: source .venv/bin/activate)
 pip install -e ".[dev]"
 
-python -m pytest -q                                   # 81 pruebas, sin red
+python -m pytest -q                                   # 83 pruebas, sin red
 python -m est01 evaluar --proveedor gemini --solo-cache   # reproduce la evaluación SIN clave
 python -m est01 aviso NOTA-003 --solo-cache           # evidencia y aviso de una nota
 python -m est01 registrar AV-PAC-303 acepta_evaluar --medico MED-04
@@ -155,13 +155,13 @@ En ADV-15 Gemini reconoce que «Lantus 20 UI en la noche» es insulina y descart
 
 ## Cómo lo probé
 
-81 pruebas automáticas (`python -m pytest -q`), todas sin red:
+83 pruebas automáticas (`python -m pytest -q`), todas sin red:
 
 | Criterio | Pruebas |
 |---|---|
 | CA1 | `test_evaluacion.py`: 0 errores críticos con reglas y con las respuestas reales de Gemini en caché. |
 | CA2 | `test_citas.py`, `test_pipeline.py`: todas las citas son literales; una cita inventada o con un número que no está en ella se descarta y el paciente termina en «revisar», nunca en «no candidato». |
-| CA3 | `test_pii.py`, `test_pipeline.py`, `test_evaluacion.py`: las 10 notas con datos personales, RUT con DV inválido y otros formatos; nada llega al modelo, a la salida ni a la caché. |
+| CA3 | `test_pii.py`, `test_pipeline.py`, `test_evaluacion.py`: las 10 notas con datos personales, RUT con DV inválido y otros formatos; nada llega al modelo, a la salida, a la caché ni a los datos del visor. |
 | CA4 | NOTA-025: HbA1c «sin información» → revisar. |
 | CA5 | NOTA-028: insulina con su cita → no candidato. |
 | CA6 | `test_aviso_registro.py`: todos los avisos tienen 60 palabras o menos y solo el `PAC-###`; peor caso incluido. |
@@ -172,7 +172,13 @@ En ADV-15 Gemini reconoce que «Lantus 20 UI en la noche» es insulina y descart
 
 ## Demo: visor de evidencia
 
-`visor/` es una página estática (HTML, CSS y JavaScript sin dependencias) publicada en Vercel. No llama a la IA ni expone claves: lee los JSON ya calculados. Muestra los avisos al médico, la tabla de las 75 notas con su etiqueta esperada, la evidencia por criterio con la frase resaltada en la nota anonimizada, las métricas y el costo. Los botones «Visto / Acepta evaluar / Descarta» registran la acción en el navegador; en el servicio real la acción se agrega a `outputs/registro_avisos.jsonl` (`python -m est01 registrar`).
+`visor/` es una página estática (HTML, CSS y JavaScript sin dependencias) publicada en Vercel. No llama a la IA ni expone claves: lee los JSON ya calculados, y dos pruebas verifican que son idénticos a `outputs/` y que no contienen datos personales.
+
+- **Avisos al médico:** bandeja con buscador y filtros (candidatos / revisar) a la izquierda y la ficha del caso a la derecha: el aviso, los datos que faltan para decidir, la nota anonimizada con cada cita resaltada y la evidencia por criterio. Al pasar el cursor o hacer clic sobre un criterio se marca su frase en la nota.
+- **Todas las notas:** las 75 notas con su etiqueta esperada, con filtros y buscador.
+- **Métricas:** indicadores principales, comparación con la regla simple y costo.
+
+Los botones «Acepta evaluar / Visto / Descarta» registran la acción en el navegador; en el servicio real la acción se agrega a `outputs/registro_avisos.jsonl` (`python -m est01 registrar`).
 
 El enunciado deja fuera de alcance una interfaz elaborada: el visor no es el producto, es una forma de revisar la evidencia sin instalar nada. Es accesible (navegación con teclado, foco visible y estados con texto, no solo color).
 
@@ -212,7 +218,7 @@ ADV-15: «Lantus 20 UI en la noche». Un componente entendió que es insulina y 
 
 ```
 src/est01/        código del asistente
-tests/            81 pruebas
+tests/            83 pruebas
 data/             paquete del desafío (sin cambios) y data/adversarial/ (propio)
 outputs/          resultados, métricas, errores, costos y caché de Gemini
 visor/            demo estática (Vercel)

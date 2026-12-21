@@ -56,3 +56,33 @@ def test_cache_del_llm_no_contiene_datos_personales():
 
     for archivo in Path(DIR_CACHE).glob("*.json"):
         assert detectar_pii(archivo.read_text(encoding="utf-8")) == [], archivo.name
+
+
+ARCHIVOS_VISOR = ("resultados.json", "metricas.json", "costos.json")
+
+
+def test_visor_publica_lo_mismo_que_outputs():
+    import pytest
+
+    if not (RAIZ / "visor" / "datos" / "resultados.json").exists():
+        pytest.skip("Visor aún no exportado.")
+    for nombre in ARCHIVOS_VISOR:
+        publicado = (RAIZ / "visor" / "datos" / nombre).read_bytes()
+        assert publicado == (RAIZ / "outputs" / nombre).read_bytes(), f"{nombre} desfasado: correr exportar-visor"
+
+
+def test_visor_no_contiene_datos_personales(notas):
+    import pytest
+
+    from est01.pii import detectar_pii
+    from test_pii import _datos_personales
+
+    if not (RAIZ / "visor" / "datos" / "resultados.json").exists():
+        pytest.skip("Visor aún no exportado.")
+    personales = [v for valores in _datos_personales(notas).values() for v in valores]
+    assert len(personales) == 20
+    for nombre in ARCHIVOS_VISOR:
+        texto = (RAIZ / "visor" / "datos" / nombre).read_text(encoding="utf-8")
+        assert detectar_pii(texto) == [], nombre
+        for v in personales:
+            assert v not in texto, f"{nombre} filtra {v!r}"
